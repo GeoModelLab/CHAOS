@@ -1,0 +1,16 @@
+# Dati grezzi — non versionare (file grandi / dati sensibili)
+data/df_breath.rds
+
+# Output generato automaticamente (può essere ricalcolato)
+output/*.png
+output/*.pdf
+
+# File temporanei R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj.user
+
+# Sistema
+.DS_Store
+Thumbs.db

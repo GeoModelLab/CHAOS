@@ -1,32 +1,38 @@
 # ══════════════════════════════════════════════════════════════════════════════
-# 03_comparison.R — Confronto CHAOS vs Metriche Classiche
+# CHAOS PIPELINE — Script 04: Confronto CHAOS vs Metriche Classiche
+# "Composite Harmonix from Organic Signals"
 #
-# Input:   metriche_classiche.csv      (da 01_prepare_data.R)
-#          metriche_chaos_globali.csv  (da 02_chaos_analysis.R)
-#          dati_giornalieri.csv        (da 01_prepare_data.R)
-#          sfm_giornaliera.csv         (da 02_chaos_analysis.R)
+# Input (da ../output/):
+#   metriche_classiche.csv     — da script 01
+#   metriche_chaos_globali.csv — da script 02
+#   dati_giornalieri.csv       — da script 01
+#   sfm_giornaliera.csv        — da script 02
 #
-# Output:  confronto_pca_scores.csv, validazione_evi.csv,
-#          validazione_sfm_cv.csv, correlazioni_chaos_classiche.csv
+# Output (in ../output/):
+#   confronto_pca_scores.csv         — coordinate PCA + distanze Procrustee
+#   validazione_evi.csv              — EVI dati vs EVI ricostruito dal WAV
+#   validazione_sfm_cv.csv           — SFM audio vs CV circadiano
+#   correlazioni_chaos_classiche.csv — matrice correlazioni cross-metriche
+#
+# Dipendenze:
+#   install.packages(c("dplyr","tidyr","ggplot2","patchwork","vegan","here"))
 # ══════════════════════════════════════════════════════════════════════════════
 
 library(dplyr)
 library(tidyr)
 library(ggplot2)
 library(patchwork)
+library(here)
 
-# Configurazione directory di lavoro dinamica
-if (Sys.getenv("RSTUDIO") == "1") {
-  setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
-}
+OUT_DIR <- here("output")
 
 # ── 1. CARICAMENTO E ALLINEAMENTO DATASET ─────────────────────────────────────
 cat("══ 1. CARICAMENTO DATASET ══\n")
 
-mc  <- read.csv("metriche_classiche.csv",      stringsAsFactors = FALSE)
-mch <- read.csv("metriche_chaos_globali.csv",  stringsAsFactors = FALSE)
-dg  <- read.csv("dati_giornalieri.csv",        stringsAsFactors = FALSE)
-sfm <- read.csv("sfm_giornaliera.csv",         stringsAsFactors = FALSE) # FIXED: Caricamento esplicito mancante
+mc  <- read.csv(file.path(OUT_DIR, "metriche_classiche.csv"),      stringsAsFactors = FALSE)
+mch <- read.csv(file.path(OUT_DIR, "metriche_chaos_globali.csv"),  stringsAsFactors = FALSE)
+dg  <- read.csv(file.path(OUT_DIR, "dati_giornalieri.csv"),        stringsAsFactors = FALSE)
+sfm <- read.csv(file.path(OUT_DIR, "sfm_giornaliera.csv"),         stringsAsFactors = FALSE)
 
 # Uniformazione identificatori geografici (pixel -> sito)
 mc  <- mc  %>% rename(sito = pixel)
@@ -80,7 +86,7 @@ p_sfm_val <- ggplot(val_sfm %>% sample_frac(pmin(1, 3000/nrow(val_sfm))), aes(x 
         panel.border = element_rect(fill = NA, color = "#e0e0e0"))
 
 print(p_sfm_val)
-write.csv(cor_sfm, "validazione_sfm_cv.csv", row.names = FALSE)
+write.csv(cor_sfm, file.path(OUT_DIR, "validazione_sfm_cv.csv"), row.names = FALSE)
 
 # ── 3. VALIDAZIONE 2: EVI AUDIO vs EVI DATI GREZZI ───────────────────────────
 cat("══ 3. VALIDAZIONE 2: REINTEGRAZIONE INDICE EVI ══\n")
@@ -104,7 +110,7 @@ p_evi_val <- ggplot(evi_val, aes(x = evi_mean_class, y = evi_mean_chaos, label =
   theme_minimal(base_size = 11)
 
 print(p_evi_val)
-write.csv(evi_val, "validazione_evi.csv", row.names = FALSE)
+write.csv(evi_val, file.path(OUT_DIR, "validazione_evi.csv"), row.names = FALSE)
 
 # ── 4. COSTRUZIONE DOPPIA ORDIANZIONE (PCA COORTE) ────────────────────────────
 cat("══ 4. ANALISI IN COMPONENTI PRINCIPALI (DOPPIA PCA) ══\n")
@@ -275,7 +281,7 @@ if (length(chaos_key) > 0 && length(class_key) > 0) {
   
   print(p_heatcor)
   write.csv(as.data.frame(mat_cor) %>% mutate(chaos_metric = rownames(mat_cor)), 
-            "correlazioni_chaos_classiche.csv", row.names = FALSE)
+            file.path(OUT_DIR, "correlazioni_chaos_classiche.csv"), row.names = FALSE)
 }
 
 # ── 7. INTERAZIONE DINAMICA EVI vs GPP IN ARCHITETTURA AUDIO ──────────────────
@@ -302,24 +308,26 @@ print(p_evi_gpp)
 # ── 8. SINTESI ED ESTRAZIONE RANKING DIVERGENTI ────────────────────────────────
 cat("══ 8. STRUTTURA DEL RE-RANKING ECOLOGICO VIA CHAOS ══\n\n")
 
-if (nrow(sc_merged) > 0) {
-  sc_rank <- sc_merged %>%
+if (nrow(sc_allineato) > 0) {
+  sc_rank <- sc_allineato %>%
     mutate(rank_class = rank(PC1_class),
            rank_chaos = rank(PC1_chaos),
            diff_rank  = abs(rank_class - rank_chaos)) %>%
     arrange(desc(diff_rank))
-  
+
   cat("Classifica dei siti per divergenza di posizionamento spaziale (PCA):\n")
   print(sc_rank %>% select(sito, rank_class, rank_chaos, diff_rank, dist_proc) %>%
           mutate(across(where(is.numeric), round, 2)))
 }
 
 # ── 9. ESPORTAZIONE E SALVATAGGIO MATRICI FINALI ──────────────────────────────
-write.csv(sc_merged, "confronto_pca_scores.csv", row.names = FALSE)
+write.csv(sc_allineato,                  file.path(OUT_DIR, "confronto_pca_scores.csv"),          row.names = FALSE)
+write.csv(evi_val,                       file.path(OUT_DIR, "validazione_evi.csv"),                row.names = FALSE)
+write.csv(cor_sfm,                       file.path(OUT_DIR, "validazione_sfm_cv.csv"),             row.names = FALSE)
 
-cat("\n[OK] Pipeline conclusa con successo. File stabili scritti su disco:\n")
-cat(" - confronto_pca_scores.csv        -> Coordinate spaziali e distanze Procrustee\n")
-cat(" - validazione_evi.csv             -> Matrice di controllo calibrazione FM\n")
-cat(" - validazione_sfm_cv.csv          -> Coefficienti di verifica rampa circadiana\n")
-cat(" - correlazioni_chaos_classiche.csv -> Tabella dei coefficienti di Pearson\n\n")
+cat("\n[OK] Pipeline conclusa con successo. File in:", OUT_DIR, "\n")
+cat(" - confronto_pca_scores.csv         → coordinate PCA + distanze Procrustee\n")
+cat(" - validazione_evi.csv              → EVI dati vs EVI ricostruito WAV\n")
+cat(" - validazione_sfm_cv.csv           → SFM audio vs CV circadiano\n")
+cat(" - correlazioni_chaos_classiche.csv → matrice correlazioni cross-metriche\n\n")
 
