@@ -5,6 +5,9 @@ data/df_breath.rds
 output/*.png
 output/*.pdf
 
+# Cartelle 'old' — versioni obsolete, non versionare
+old/
+
 # File temporanei R
 .Rhistory
 .RData
