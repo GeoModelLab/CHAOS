@@ -1,0 +1,1621 @@
+encoding,site,date,phenofit_R_doy,page_port_doy,difference_days
+"reference audio (vvvv, 10 July)",CA-Oas,start,132,132,0
+"reference audio (vvvv, 10 July)",CA-Oas,maturity,175,175,0
+"reference audio (vvvv, 10 July)",CA-Oas,senescence,236,237,1
+"reference audio (vvvv, 10 July)",CA-Oas,end,289,288,-1
+"reference audio (vvvv, 10 July)",DK-Sor,start,108,108,0
+"reference audio (vvvv, 10 July)",DK-Sor,maturity,157,157,0
+"reference audio (vvvv, 10 July)",DK-Sor,senescence,244,246,2
+"reference audio (vvvv, 10 July)",DK-Sor,end,321,321,0
+"reference audio (vvvv, 10 July)",FR-Fon,start,104,104,0
+"reference audio (vvvv, 10 July)",FR-Fon,maturity,152,152,0
+"reference audio (vvvv, 10 July)",FR-Fon,senescence,258,259,1
+"reference audio (vvvv, 10 July)",FR-Fon,end,329,329,0
+"reference audio (vvvv, 10 July)",IT-Col,start,124,124,0
+"reference audio (vvvv, 10 July)",IT-Col,maturity,171,171,0
+"reference audio (vvvv, 10 July)",IT-Col,senescence,239,241,2
+"reference audio (vvvv, 10 July)",IT-Col,end,316,316,0
+"reference audio (vvvv, 10 July)",JP-Api,start,126,126,0
+"reference audio (vvvv, 10 July)",JP-Api,maturity,157,158,1
+"reference audio (vvvv, 10 July)",JP-Api,senescence,255,255,0
+"reference audio (vvvv, 10 July)",JP-Api,end,311,310,-1
+"reference audio (vvvv, 10 July)",JP-Spp,start,124,124,0
+"reference audio (vvvv, 10 July)",JP-Spp,maturity,164,164,0
+"reference audio (vvvv, 10 July)",JP-Spp,senescence,263,264,1
+"reference audio (vvvv, 10 July)",JP-Spp,end,321,321,0
+"reference audio (vvvv, 10 July)",JP-Tak,start,132,132,0
+"reference audio (vvvv, 10 July)",JP-Tak,maturity,160,159,-1
+"reference audio (vvvv, 10 July)",JP-Tak,senescence,251,251,0
+"reference audio (vvvv, 10 July)",JP-Tak,end,316,315,-1
+"reference audio (vvvv, 10 July)",US-Bar,start,123,123,0
+"reference audio (vvvv, 10 July)",US-Bar,maturity,164,164,0
+"reference audio (vvvv, 10 July)",US-Bar,senescence,249,249,0
+"reference audio (vvvv, 10 July)",US-Bar,end,308,308,0
+"reference audio (vvvv, 10 July)",US-Ha1,start,135,134,-1
+"reference audio (vvvv, 10 July)",US-Ha1,maturity,174,174,0
+"reference audio (vvvv, 10 July)",US-Ha1,senescence,239,237,-2
+"reference audio (vvvv, 10 July)",US-Ha1,end,314,314,0
+"reference audio (vvvv, 10 July)",US-MMS,start,114,114,0
+"reference audio (vvvv, 10 July)",US-MMS,maturity,160,160,0
+"reference audio (vvvv, 10 July)",US-MMS,senescence,241,241,0
+"reference audio (vvvv, 10 July)",US-MMS,end,320,320,0
+"reference audio (vvvv, 10 July)",US-Moz,start,107,106,-1
+"reference audio (vvvv, 10 July)",US-Moz,maturity,155,155,0
+"reference audio (vvvv, 10 July)",US-Moz,senescence,284,284,0
+"reference audio (vvvv, 10 July)",US-Moz,end,322,321,-1
+"reference audio (vvvv, 10 July)",US-Pfa,start,117,116,-1
+"reference audio (vvvv, 10 July)",US-Pfa,maturity,174,174,0
+"reference audio (vvvv, 10 July)",US-Pfa,senescence,240,241,1
+"reference audio (vvvv, 10 July)",US-Pfa,end,314,315,1
+"reference audio (vvvv, 10 July)",US-UMB,start,135,136,1
+"reference audio (vvvv, 10 July)",US-UMB,maturity,174,174,0
+"reference audio (vvvv, 10 July)",US-UMB,senescence,253,253,0
+"reference audio (vvvv, 10 July)",US-UMB,end,311,310,-1
+"reference audio (vvvv, 10 July)",US-UMd,start,129,128,-1
+"reference audio (vvvv, 10 July)",US-UMd,maturity,172,172,0
+"reference audio (vvvv, 10 July)",US-UMd,senescence,262,263,1
+"reference audio (vvvv, 10 July)",US-UMd,end,311,311,0
+"reference audio (vvvv, 10 July)",US-WCr,start,141,142,1
+"reference audio (vvvv, 10 July)",US-WCr,maturity,171,170,-1
+"reference audio (vvvv, 10 July)",US-WCr,senescence,235,236,1
+"reference audio (vvvv, 10 July)",US-WCr,end,297,296,-1
+"earlier render (vvvv, 15 June)",CA-Oas,start,131,131,0
+"earlier render (vvvv, 15 June)",CA-Oas,maturity,174,174,0
+"earlier render (vvvv, 15 June)",CA-Oas,senescence,236,237,1
+"earlier render (vvvv, 15 June)",CA-Oas,end,292,291,-1
+"earlier render (vvvv, 15 June)",DK-Sor,start,101,100,-1
+"earlier render (vvvv, 15 June)",DK-Sor,maturity,156,156,0
+"earlier render (vvvv, 15 June)",DK-Sor,senescence,245,245,0
+"earlier render (vvvv, 15 June)",DK-Sor,end,324,323,-1
+"earlier render (vvvv, 15 June)",FR-Fon,start,101,101,0
+"earlier render (vvvv, 15 June)",FR-Fon,maturity,150,150,0
+"earlier render (vvvv, 15 June)",FR-Fon,senescence,253,253,0
+"earlier render (vvvv, 15 June)",FR-Fon,end,330,330,0
+"earlier render (vvvv, 15 June)",IT-Col,start,123,123,0
+"earlier render (vvvv, 15 June)",IT-Col,maturity,169,169,0
+"earlier render (vvvv, 15 June)",IT-Col,senescence,241,245,4
+"earlier render (vvvv, 15 June)",IT-Col,end,317,317,0
+"earlier render (vvvv, 15 June)",JP-Api,start,126,126,0
+"earlier render (vvvv, 15 June)",JP-Api,maturity,158,158,0
+"earlier render (vvvv, 15 June)",JP-Api,senescence,252,253,1
+"earlier render (vvvv, 15 June)",JP-Api,end,316,315,-1
+"earlier render (vvvv, 15 June)",JP-Spp,start,123,123,0
+"earlier render (vvvv, 15 June)",JP-Spp,maturity,161,161,0
+"earlier render (vvvv, 15 June)",JP-Spp,senescence,260,261,1
+"earlier render (vvvv, 15 June)",JP-Spp,end,327,327,0
+"earlier render (vvvv, 15 June)",JP-Tak,start,132,133,1
+"earlier render (vvvv, 15 June)",JP-Tak,maturity,159,159,0
+"earlier render (vvvv, 15 June)",JP-Tak,senescence,251,250,-1
+"earlier render (vvvv, 15 June)",JP-Tak,end,318,317,-1
+"earlier render (vvvv, 15 June)",US-Bar,start,117,117,0
+"earlier render (vvvv, 15 June)",US-Bar,maturity,167,168,1
+"earlier render (vvvv, 15 June)",US-Bar,senescence,251,252,1
+"earlier render (vvvv, 15 June)",US-Bar,end,311,310,-1
+"earlier render (vvvv, 15 June)",US-Ha1,start,130,130,0
+"earlier render (vvvv, 15 June)",US-Ha1,maturity,177,176,-1
+"earlier render (vvvv, 15 June)",US-Ha1,senescence,233,233,0
+"earlier render (vvvv, 15 June)",US-Ha1,end,319,319,0
+"earlier render (vvvv, 15 June)",US-MMS,start,111,111,0
+"earlier render (vvvv, 15 June)",US-MMS,maturity,157,157,0
+"earlier render (vvvv, 15 June)",US-MMS,senescence,240,241,1
+"earlier render (vvvv, 15 June)",US-MMS,end,325,325,0
+"earlier render (vvvv, 15 June)",US-Moz,start,102,101,-1
+"earlier render (vvvv, 15 June)",US-Moz,maturity,153,153,0
+"earlier render (vvvv, 15 June)",US-Moz,senescence,276,277,1
+"earlier render (vvvv, 15 June)",US-Moz,end,324,324,0
+"earlier render (vvvv, 15 June)",US-Pfa,start,104,104,0
+"earlier render (vvvv, 15 June)",US-Pfa,maturity,175,175,0
+"earlier render (vvvv, 15 June)",US-Pfa,senescence,243,243,0
+"earlier render (vvvv, 15 June)",US-Pfa,end,321,321,0
+"earlier render (vvvv, 15 June)",US-UMB,start,130,130,0
+"earlier render (vvvv, 15 June)",US-UMB,maturity,173,173,0
+"earlier render (vvvv, 15 June)",US-UMB,senescence,252,253,1
+"earlier render (vvvv, 15 June)",US-UMB,end,314,314,0
+"earlier render (vvvv, 15 June)",US-UMd,start,121,121,0
+"earlier render (vvvv, 15 June)",US-UMd,maturity,166,166,0
+"earlier render (vvvv, 15 June)",US-UMd,senescence,257,258,1
+"earlier render (vvvv, 15 June)",US-UMd,end,308,308,0
+"earlier render (vvvv, 15 June)",US-WCr,start,131,131,0
+"earlier render (vvvv, 15 June)",US-WCr,maturity,176,176,0
+"earlier render (vvvv, 15 June)",US-WCr,senescence,239,240,1
+"earlier render (vvvv, 15 June)",US-WCr,end,297,296,-1
+"browser, reference settings",CA-Oas,start,134,133,-1
+"browser, reference settings",CA-Oas,maturity,176,176,0
+"browser, reference settings",CA-Oas,senescence,236,236,0
+"browser, reference settings",CA-Oas,end,291,290,-1
+"browser, reference settings",DK-Sor,start,113,112,-1
+"browser, reference settings",DK-Sor,maturity,159,159,0
+"browser, reference settings",DK-Sor,senescence,254,255,1
+"browser, reference settings",DK-Sor,end,322,322,0
+"browser, reference settings",FR-Fon,start,107,107,0
+"browser, reference settings",FR-Fon,maturity,150,151,1
+"browser, reference settings",FR-Fon,senescence,254,254,0
+"browser, reference settings",FR-Fon,end,331,331,0
+"browser, reference settings",IT-Col,start,125,124,-1
+"browser, reference settings",IT-Col,maturity,173,172,-1
+"browser, reference settings",IT-Col,senescence,242,238,-4
+"browser, reference settings",IT-Col,end,318,318,0
+"browser, reference settings",JP-Api,start,128,128,0
+"browser, reference settings",JP-Api,maturity,160,160,0
+"browser, reference settings",JP-Api,senescence,254,255,1
+"browser, reference settings",JP-Api,end,313,313,0
+"browser, reference settings",JP-Spp,start,125,125,0
+"browser, reference settings",JP-Spp,maturity,165,165,0
+"browser, reference settings",JP-Spp,senescence,262,263,1
+"browser, reference settings",JP-Spp,end,322,321,-1
+"browser, reference settings",JP-Tak,start,133,133,0
+"browser, reference settings",JP-Tak,maturity,161,161,0
+"browser, reference settings",JP-Tak,senescence,251,250,-1
+"browser, reference settings",JP-Tak,end,317,317,0
+"browser, reference settings",US-Bar,start,124,124,0
+"browser, reference settings",US-Bar,maturity,168,168,0
+"browser, reference settings",US-Bar,senescence,250,250,0
+"browser, reference settings",US-Bar,end,309,309,0
+"browser, reference settings",US-Ha1,start,135,135,0
+"browser, reference settings",US-Ha1,maturity,177,177,0
+"browser, reference settings",US-Ha1,senescence,240,240,0
+"browser, reference settings",US-Ha1,end,314,314,0
+"browser, reference settings",US-MMS,start,118,118,0
+"browser, reference settings",US-MMS,maturity,160,160,0
+"browser, reference settings",US-MMS,senescence,245,247,2
+"browser, reference settings",US-MMS,end,321,320,-1
+"browser, reference settings",US-Moz,start,109,109,0
+"browser, reference settings",US-Moz,maturity,155,155,0
+"browser, reference settings",US-Moz,senescence,279,279,0
+"browser, reference settings",US-Moz,end,322,322,0
+"browser, reference settings",US-Pfa,start,118,117,-1
+"browser, reference settings",US-Pfa,maturity,176,176,0
+"browser, reference settings",US-Pfa,senescence,241,242,1
+"browser, reference settings",US-Pfa,end,315,315,0
+"browser, reference settings",US-UMB,start,135,135,0
+"browser, reference settings",US-UMB,maturity,175,175,0
+"browser, reference settings",US-UMB,senescence,254,255,1
+"browser, reference settings",US-UMB,end,311,310,-1
+"browser, reference settings",US-UMd,start,131,131,0
+"browser, reference settings",US-UMd,maturity,173,173,0
+"browser, reference settings",US-UMd,senescence,261,262,1
+"browser, reference settings",US-UMd,end,313,312,-1
+"browser, reference settings",US-WCr,start,136,137,1
+"browser, reference settings",US-WCr,maturity,178,178,0
+"browser, reference settings",US-WCr,senescence,233,232,-1
+"browser, reference settings",US-WCr,end,298,299,1
+distortion_x0.0,CA-Oas,start,133,133,0
+distortion_x0.0,CA-Oas,maturity,174,174,0
+distortion_x0.0,CA-Oas,senescence,232,232,0
+distortion_x0.0,CA-Oas,end,289,289,0
+distortion_x0.0,DK-Sor,start,107,107,0
+distortion_x0.0,DK-Sor,maturity,157,157,0
+distortion_x0.0,DK-Sor,senescence,231,232,1
+distortion_x0.0,DK-Sor,end,318,318,0
+distortion_x0.0,FR-Fon,start,103,103,0
+distortion_x0.0,FR-Fon,maturity,149,149,0
+distortion_x0.0,FR-Fon,senescence,240,241,1
+distortion_x0.0,FR-Fon,end,326,325,-1
+distortion_x0.0,IT-Col,start,120,120,0
+distortion_x0.0,IT-Col,maturity,168,168,0
+distortion_x0.0,IT-Col,senescence,235,236,1
+distortion_x0.0,IT-Col,end,316,316,0
+distortion_x0.0,JP-Api,start,128,128,0
+distortion_x0.0,JP-Api,maturity,158,158,0
+distortion_x0.0,JP-Api,senescence,251,252,1
+distortion_x0.0,JP-Api,end,311,311,0
+distortion_x0.0,JP-Spp,start,125,125,0
+distortion_x0.0,JP-Spp,maturity,164,164,0
+distortion_x0.0,JP-Spp,senescence,257,257,0
+distortion_x0.0,JP-Spp,end,319,318,-1
+distortion_x0.0,JP-Tak,start,133,133,0
+distortion_x0.0,JP-Tak,maturity,161,160,-1
+distortion_x0.0,JP-Tak,senescence,244,244,0
+distortion_x0.0,JP-Tak,end,315,315,0
+distortion_x0.0,US-Bar,start,124,124,0
+distortion_x0.0,US-Bar,maturity,166,166,0
+distortion_x0.0,US-Bar,senescence,244,245,1
+distortion_x0.0,US-Bar,end,306,306,0
+distortion_x0.0,US-Ha1,start,130,130,0
+distortion_x0.0,US-Ha1,maturity,175,175,0
+distortion_x0.0,US-Ha1,senescence,243,245,2
+distortion_x0.0,US-Ha1,end,311,310,-1
+distortion_x0.0,US-MMS,start,112,112,0
+distortion_x0.0,US-MMS,maturity,156,156,0
+distortion_x0.0,US-MMS,senescence,243,244,1
+distortion_x0.0,US-MMS,end,318,318,0
+distortion_x0.0,US-Moz,start,107,107,0
+distortion_x0.0,US-Moz,maturity,155,155,0
+distortion_x0.0,US-Moz,senescence,270,272,2
+distortion_x0.0,US-Moz,end,320,319,-1
+distortion_x0.0,US-Pfa,start,122,122,0
+distortion_x0.0,US-Pfa,maturity,176,176,0
+distortion_x0.0,US-Pfa,senescence,227,228,1
+distortion_x0.0,US-Pfa,end,309,309,0
+distortion_x0.0,US-UMB,start,133,133,0
+distortion_x0.0,US-UMB,maturity,173,173,0
+distortion_x0.0,US-UMB,senescence,249,250,1
+distortion_x0.0,US-UMB,end,309,308,-1
+distortion_x0.0,US-UMd,start,129,129,0
+distortion_x0.0,US-UMd,maturity,171,171,0
+distortion_x0.0,US-UMd,senescence,254,255,1
+distortion_x0.0,US-UMd,end,311,310,-1
+distortion_x0.0,US-WCr,start,135,135,0
+distortion_x0.0,US-WCr,maturity,175,175,0
+distortion_x0.0,US-WCr,senescence,235,236,1
+distortion_x0.0,US-WCr,end,295,295,0
+distortion_x0.25,CA-Oas,start,133,133,0
+distortion_x0.25,CA-Oas,maturity,175,175,0
+distortion_x0.25,CA-Oas,senescence,233,233,0
+distortion_x0.25,CA-Oas,end,290,290,0
+distortion_x0.25,DK-Sor,start,107,107,0
+distortion_x0.25,DK-Sor,maturity,157,157,0
+distortion_x0.25,DK-Sor,senescence,237,238,1
+distortion_x0.25,DK-Sor,end,319,319,0
+distortion_x0.25,FR-Fon,start,103,103,0
+distortion_x0.25,FR-Fon,maturity,149,149,0
+distortion_x0.25,FR-Fon,senescence,245,245,0
+distortion_x0.25,FR-Fon,end,327,327,0
+distortion_x0.25,IT-Col,start,120,120,0
+distortion_x0.25,IT-Col,maturity,168,168,0
+distortion_x0.25,IT-Col,senescence,238,239,1
+distortion_x0.25,IT-Col,end,317,316,-1
+distortion_x0.25,JP-Api,start,127,128,1
+distortion_x0.25,JP-Api,maturity,159,158,-1
+distortion_x0.25,JP-Api,senescence,252,253,1
+distortion_x0.25,JP-Api,end,312,312,0
+distortion_x0.25,JP-Spp,start,125,125,0
+distortion_x0.25,JP-Spp,maturity,164,164,0
+distortion_x0.25,JP-Spp,senescence,259,260,1
+distortion_x0.25,JP-Spp,end,319,319,0
+distortion_x0.25,JP-Tak,start,133,133,0
+distortion_x0.25,JP-Tak,maturity,161,161,0
+distortion_x0.25,JP-Tak,senescence,246,247,1
+distortion_x0.25,JP-Tak,end,314,316,2
+distortion_x0.25,US-Bar,start,123,123,0
+distortion_x0.25,US-Bar,maturity,166,166,0
+distortion_x0.25,US-Bar,senescence,246,247,1
+distortion_x0.25,US-Bar,end,307,307,0
+distortion_x0.25,US-Ha1,start,131,130,-1
+distortion_x0.25,US-Ha1,maturity,175,175,0
+distortion_x0.25,US-Ha1,senescence,246,247,1
+distortion_x0.25,US-Ha1,end,311,310,-1
+distortion_x0.25,US-MMS,start,112,112,0
+distortion_x0.25,US-MMS,maturity,155,155,0
+distortion_x0.25,US-MMS,senescence,245,245,0
+distortion_x0.25,US-MMS,end,319,319,0
+distortion_x0.25,US-Moz,start,107,107,0
+distortion_x0.25,US-Moz,maturity,155,155,0
+distortion_x0.25,US-Moz,senescence,272,273,1
+distortion_x0.25,US-Moz,end,320,319,-1
+distortion_x0.25,US-Pfa,start,121,121,0
+distortion_x0.25,US-Pfa,maturity,176,176,0
+distortion_x0.25,US-Pfa,senescence,230,232,2
+distortion_x0.25,US-Pfa,end,311,310,-1
+distortion_x0.25,US-UMB,start,133,133,0
+distortion_x0.25,US-UMB,maturity,173,173,0
+distortion_x0.25,US-UMB,senescence,251,252,1
+distortion_x0.25,US-UMB,end,309,309,0
+distortion_x0.25,US-UMd,start,129,129,0
+distortion_x0.25,US-UMd,maturity,171,171,0
+distortion_x0.25,US-UMd,senescence,256,257,1
+distortion_x0.25,US-UMd,end,312,311,-1
+distortion_x0.25,US-WCr,start,134,135,1
+distortion_x0.25,US-WCr,maturity,176,176,0
+distortion_x0.25,US-WCr,senescence,236,237,1
+distortion_x0.25,US-WCr,end,296,296,0
+distortion_x0.5,CA-Oas,start,133,133,0
+distortion_x0.5,CA-Oas,maturity,175,175,0
+distortion_x0.5,CA-Oas,senescence,234,235,1
+distortion_x0.5,CA-Oas,end,291,290,-1
+distortion_x0.5,DK-Sor,start,107,107,0
+distortion_x0.5,DK-Sor,maturity,157,157,0
+distortion_x0.5,DK-Sor,senescence,243,244,1
+distortion_x0.5,DK-Sor,end,320,320,0
+distortion_x0.5,FR-Fon,start,103,103,0
+distortion_x0.5,FR-Fon,maturity,149,149,0
+distortion_x0.5,FR-Fon,senescence,248,249,1
+distortion_x0.5,FR-Fon,end,328,328,0
+distortion_x0.5,IT-Col,start,120,120,0
+distortion_x0.5,IT-Col,maturity,168,169,1
+distortion_x0.5,IT-Col,senescence,240,241,1
+distortion_x0.5,IT-Col,end,318,317,-1
+distortion_x0.5,JP-Api,start,127,128,1
+distortion_x0.5,JP-Api,maturity,159,159,0
+distortion_x0.5,JP-Api,senescence,253,254,1
+distortion_x0.5,JP-Api,end,312,312,0
+distortion_x0.5,JP-Spp,start,124,124,0
+distortion_x0.5,JP-Spp,maturity,164,164,0
+distortion_x0.5,JP-Spp,senescence,260,261,1
+distortion_x0.5,JP-Spp,end,320,320,0
+distortion_x0.5,JP-Tak,start,133,133,0
+distortion_x0.5,JP-Tak,maturity,161,161,0
+distortion_x0.5,JP-Tak,senescence,249,250,1
+distortion_x0.5,JP-Tak,end,316,316,0
+distortion_x0.5,US-Bar,start,123,123,0
+distortion_x0.5,US-Bar,maturity,167,167,0
+distortion_x0.5,US-Bar,senescence,247,248,1
+distortion_x0.5,US-Bar,end,308,308,0
+distortion_x0.5,US-Ha1,start,130,131,1
+distortion_x0.5,US-Ha1,maturity,175,175,0
+distortion_x0.5,US-Ha1,senescence,243,244,1
+distortion_x0.5,US-Ha1,end,313,313,0
+distortion_x0.5,US-MMS,start,112,112,0
+distortion_x0.5,US-MMS,maturity,156,156,0
+distortion_x0.5,US-MMS,senescence,246,247,1
+distortion_x0.5,US-MMS,end,320,320,0
+distortion_x0.5,US-Moz,start,108,108,0
+distortion_x0.5,US-Moz,maturity,155,155,0
+distortion_x0.5,US-Moz,senescence,274,275,1
+distortion_x0.5,US-Moz,end,320,320,0
+distortion_x0.5,US-Pfa,start,120,120,0
+distortion_x0.5,US-Pfa,maturity,176,176,0
+distortion_x0.5,US-Pfa,senescence,234,235,1
+distortion_x0.5,US-Pfa,end,312,312,0
+distortion_x0.5,US-UMB,start,133,133,0
+distortion_x0.5,US-UMB,maturity,173,173,0
+distortion_x0.5,US-UMB,senescence,252,253,1
+distortion_x0.5,US-UMB,end,310,310,0
+distortion_x0.5,US-UMd,start,129,129,0
+distortion_x0.5,US-UMd,maturity,171,171,0
+distortion_x0.5,US-UMd,senescence,257,259,2
+distortion_x0.5,US-UMd,end,312,311,-1
+distortion_x0.5,US-WCr,start,134,135,1
+distortion_x0.5,US-WCr,maturity,176,176,0
+distortion_x0.5,US-WCr,senescence,237,237,0
+distortion_x0.5,US-WCr,end,297,297,0
+distortion_x0.75,CA-Oas,start,133,133,0
+distortion_x0.75,CA-Oas,maturity,175,175,0
+distortion_x0.75,CA-Oas,senescence,235,236,1
+distortion_x0.75,CA-Oas,end,291,291,0
+distortion_x0.75,DK-Sor,start,108,108,0
+distortion_x0.75,DK-Sor,maturity,158,158,0
+distortion_x0.75,DK-Sor,senescence,248,249,1
+distortion_x0.75,DK-Sor,end,322,321,-1
+distortion_x0.75,FR-Fon,start,104,104,0
+distortion_x0.75,FR-Fon,maturity,149,149,0
+distortion_x0.75,FR-Fon,senescence,251,251,0
+distortion_x0.75,FR-Fon,end,330,330,0
+distortion_x0.75,IT-Col,start,121,121,0
+distortion_x0.75,IT-Col,maturity,170,170,0
+distortion_x0.75,IT-Col,senescence,242,244,2
+distortion_x0.75,IT-Col,end,318,317,-1
+distortion_x0.75,JP-Api,start,128,128,0
+distortion_x0.75,JP-Api,maturity,159,159,0
+distortion_x0.75,JP-Api,senescence,254,255,1
+distortion_x0.75,JP-Api,end,313,312,-1
+distortion_x0.75,JP-Spp,start,125,124,-1
+distortion_x0.75,JP-Spp,maturity,165,164,-1
+distortion_x0.75,JP-Spp,senescence,262,262,0
+distortion_x0.75,JP-Spp,end,321,321,0
+distortion_x0.75,JP-Tak,start,133,133,0
+distortion_x0.75,JP-Tak,maturity,161,161,0
+distortion_x0.75,JP-Tak,senescence,248,251,3
+distortion_x0.75,JP-Tak,end,316,317,1
+distortion_x0.75,US-Bar,start,123,123,0
+distortion_x0.75,US-Bar,maturity,167,167,0
+distortion_x0.75,US-Bar,senescence,249,250,1
+distortion_x0.75,US-Bar,end,309,308,-1
+distortion_x0.75,US-Ha1,start,132,132,0
+distortion_x0.75,US-Ha1,maturity,176,176,0
+distortion_x0.75,US-Ha1,senescence,243,242,-1
+distortion_x0.75,US-Ha1,end,314,314,0
+distortion_x0.75,US-MMS,start,114,114,0
+distortion_x0.75,US-MMS,maturity,157,157,0
+distortion_x0.75,US-MMS,senescence,247,248,1
+distortion_x0.75,US-MMS,end,321,320,-1
+distortion_x0.75,US-Moz,start,108,108,0
+distortion_x0.75,US-Moz,maturity,155,155,0
+distortion_x0.75,US-Moz,senescence,276,277,1
+distortion_x0.75,US-Moz,end,322,321,-1
+distortion_x0.75,US-Pfa,start,119,119,0
+distortion_x0.75,US-Pfa,maturity,176,176,0
+distortion_x0.75,US-Pfa,senescence,238,239,1
+distortion_x0.75,US-Pfa,end,313,313,0
+distortion_x0.75,US-UMB,start,133,133,0
+distortion_x0.75,US-UMB,maturity,173,173,0
+distortion_x0.75,US-UMB,senescence,254,255,1
+distortion_x0.75,US-UMB,end,311,310,-1
+distortion_x0.75,US-UMd,start,130,129,-1
+distortion_x0.75,US-UMd,maturity,172,172,0
+distortion_x0.75,US-UMd,senescence,259,260,1
+distortion_x0.75,US-UMd,end,313,312,-1
+distortion_x0.75,US-WCr,start,135,135,0
+distortion_x0.75,US-WCr,maturity,177,177,0
+distortion_x0.75,US-WCr,senescence,236,237,1
+distortion_x0.75,US-WCr,end,298,297,-1
+gain_earlier_render,CA-Oas,start,131,131,0
+gain_earlier_render,CA-Oas,maturity,176,176,0
+gain_earlier_render,CA-Oas,senescence,235,235,0
+gain_earlier_render,CA-Oas,end,294,293,-1
+gain_earlier_render,DK-Sor,start,103,103,0
+gain_earlier_render,DK-Sor,maturity,157,157,0
+gain_earlier_render,DK-Sor,senescence,248,248,0
+gain_earlier_render,DK-Sor,end,324,324,0
+gain_earlier_render,FR-Fon,start,104,104,0
+gain_earlier_render,FR-Fon,maturity,151,151,0
+gain_earlier_render,FR-Fon,senescence,254,254,0
+gain_earlier_render,FR-Fon,end,330,330,0
+gain_earlier_render,IT-Col,start,122,122,0
+gain_earlier_render,IT-Col,maturity,172,171,-1
+gain_earlier_render,IT-Col,senescence,241,241,0
+gain_earlier_render,IT-Col,end,318,318,0
+gain_earlier_render,JP-Api,start,127,127,0
+gain_earlier_render,JP-Api,maturity,160,160,0
+gain_earlier_render,JP-Api,senescence,253,254,1
+gain_earlier_render,JP-Api,end,315,315,0
+gain_earlier_render,JP-Spp,start,121,121,0
+gain_earlier_render,JP-Spp,maturity,166,166,0
+gain_earlier_render,JP-Spp,senescence,263,264,1
+gain_earlier_render,JP-Spp,end,326,325,-1
+gain_earlier_render,JP-Tak,start,133,133,0
+gain_earlier_render,JP-Tak,maturity,161,161,0
+gain_earlier_render,JP-Tak,senescence,246,250,4
+gain_earlier_render,JP-Tak,end,320,317,-3
+gain_earlier_render,US-Bar,start,119,119,0
+gain_earlier_render,US-Bar,maturity,169,169,0
+gain_earlier_render,US-Bar,senescence,248,248,0
+gain_earlier_render,US-Bar,end,313,313,0
+gain_earlier_render,US-Ha1,start,130,132,2
+gain_earlier_render,US-Ha1,maturity,177,178,1
+gain_earlier_render,US-Ha1,senescence,236,245,9
+gain_earlier_render,US-Ha1,end,318,315,-3
+gain_earlier_render,US-MMS,start,114,114,0
+gain_earlier_render,US-MMS,maturity,157,158,1
+gain_earlier_render,US-MMS,senescence,244,246,2
+gain_earlier_render,US-MMS,end,324,324,0
+gain_earlier_render,US-Moz,start,106,106,0
+gain_earlier_render,US-Moz,maturity,155,155,0
+gain_earlier_render,US-Moz,senescence,276,277,1
+gain_earlier_render,US-Moz,end,324,323,-1
+gain_earlier_render,US-Pfa,start,106,107,1
+gain_earlier_render,US-Pfa,maturity,176,176,0
+gain_earlier_render,US-Pfa,senescence,243,242,-1
+gain_earlier_render,US-Pfa,end,320,321,1
+gain_earlier_render,US-UMB,start,132,132,0
+gain_earlier_render,US-UMB,maturity,175,175,0
+gain_earlier_render,US-UMB,senescence,254,255,1
+gain_earlier_render,US-UMB,end,313,313,0
+gain_earlier_render,US-UMd,start,128,129,1
+gain_earlier_render,US-UMd,maturity,173,173,0
+gain_earlier_render,US-UMd,senescence,264,263,-1
+gain_earlier_render,US-UMd,end,315,315,0
+gain_earlier_render,US-WCr,start,129,129,0
+gain_earlier_render,US-WCr,maturity,179,180,1
+gain_earlier_render,US-WCr,senescence,220,220,0
+gain_earlier_render,US-WCr,end,308,308,0
+gain_evi_x0.5,CA-Oas,start,134,133,-1
+gain_evi_x0.5,CA-Oas,maturity,176,176,0
+gain_evi_x0.5,CA-Oas,senescence,236,236,0
+gain_evi_x0.5,CA-Oas,end,291,291,0
+gain_evi_x0.5,DK-Sor,start,112,113,1
+gain_evi_x0.5,DK-Sor,maturity,159,160,1
+gain_evi_x0.5,DK-Sor,senescence,253,258,5
+gain_evi_x0.5,DK-Sor,end,323,322,-1
+gain_evi_x0.5,FR-Fon,start,107,107,0
+gain_evi_x0.5,FR-Fon,maturity,150,150,0
+gain_evi_x0.5,FR-Fon,senescence,254,254,0
+gain_evi_x0.5,FR-Fon,end,331,331,0
+gain_evi_x0.5,IT-Col,start,125,125,0
+gain_evi_x0.5,IT-Col,maturity,172,172,0
+gain_evi_x0.5,IT-Col,senescence,235,238,3
+gain_evi_x0.5,IT-Col,end,319,318,-1
+gain_evi_x0.5,JP-Api,start,128,129,1
+gain_evi_x0.5,JP-Api,maturity,160,160,0
+gain_evi_x0.5,JP-Api,senescence,254,255,1
+gain_evi_x0.5,JP-Api,end,314,313,-1
+gain_evi_x0.5,JP-Spp,start,126,126,0
+gain_evi_x0.5,JP-Spp,maturity,165,164,-1
+gain_evi_x0.5,JP-Spp,senescence,262,263,1
+gain_evi_x0.5,JP-Spp,end,322,321,-1
+gain_evi_x0.5,JP-Tak,start,133,133,0
+gain_evi_x0.5,JP-Tak,maturity,161,161,0
+gain_evi_x0.5,JP-Tak,senescence,249,251,2
+gain_evi_x0.5,JP-Tak,end,318,317,-1
+gain_evi_x0.5,US-Bar,start,124,124,0
+gain_evi_x0.5,US-Bar,maturity,168,168,0
+gain_evi_x0.5,US-Bar,senescence,249,250,1
+gain_evi_x0.5,US-Bar,end,310,309,-1
+gain_evi_x0.5,US-Ha1,start,133,134,1
+gain_evi_x0.5,US-Ha1,maturity,178,178,0
+gain_evi_x0.5,US-Ha1,senescence,236,237,1
+gain_evi_x0.5,US-Ha1,end,316,315,-1
+gain_evi_x0.5,US-MMS,start,118,118,0
+gain_evi_x0.5,US-MMS,maturity,160,160,0
+gain_evi_x0.5,US-MMS,senescence,245,247,2
+gain_evi_x0.5,US-MMS,end,321,320,-1
+gain_evi_x0.5,US-Moz,start,110,110,0
+gain_evi_x0.5,US-Moz,maturity,155,155,0
+gain_evi_x0.5,US-Moz,senescence,279,279,0
+gain_evi_x0.5,US-Moz,end,322,321,-1
+gain_evi_x0.5,US-Pfa,start,117,117,0
+gain_evi_x0.5,US-Pfa,maturity,177,177,0
+gain_evi_x0.5,US-Pfa,senescence,241,241,0
+gain_evi_x0.5,US-Pfa,end,316,316,0
+gain_evi_x0.5,US-UMB,start,135,135,0
+gain_evi_x0.5,US-UMB,maturity,174,175,1
+gain_evi_x0.5,US-UMB,senescence,251,253,2
+gain_evi_x0.5,US-UMB,end,312,312,0
+gain_evi_x0.5,US-UMd,start,131,131,0
+gain_evi_x0.5,US-UMd,maturity,173,173,0
+gain_evi_x0.5,US-UMd,senescence,261,262,1
+gain_evi_x0.5,US-UMd,end,313,313,0
+gain_evi_x0.5,US-WCr,start,137,137,0
+gain_evi_x0.5,US-WCr,maturity,178,178,0
+gain_evi_x0.5,US-WCr,senescence,231,232,1
+gain_evi_x0.5,US-WCr,end,299,299,0
+gain_evi_x2.0,CA-Oas,start,132,132,0
+gain_evi_x2.0,CA-Oas,maturity,177,177,0
+gain_evi_x2.0,CA-Oas,senescence,236,236,0
+gain_evi_x2.0,CA-Oas,end,291,291,0
+gain_evi_x2.0,DK-Sor,start,112,112,0
+gain_evi_x2.0,DK-Sor,maturity,159,159,0
+gain_evi_x2.0,DK-Sor,senescence,255,257,2
+gain_evi_x2.0,DK-Sor,end,321,321,0
+gain_evi_x2.0,FR-Fon,start,106,106,0
+gain_evi_x2.0,FR-Fon,maturity,151,151,0
+gain_evi_x2.0,FR-Fon,senescence,254,254,0
+gain_evi_x2.0,FR-Fon,end,331,331,0
+gain_evi_x2.0,IT-Col,start,122,123,1
+gain_evi_x2.0,IT-Col,maturity,173,173,0
+gain_evi_x2.0,IT-Col,senescence,240,240,0
+gain_evi_x2.0,IT-Col,end,318,317,-1
+gain_evi_x2.0,JP-Api,start,127,126,-1
+gain_evi_x2.0,JP-Api,maturity,160,161,1
+gain_evi_x2.0,JP-Api,senescence,255,256,1
+gain_evi_x2.0,JP-Api,end,313,313,0
+gain_evi_x2.0,JP-Spp,start,124,124,0
+gain_evi_x2.0,JP-Spp,maturity,166,166,0
+gain_evi_x2.0,JP-Spp,senescence,264,265,1
+gain_evi_x2.0,JP-Spp,end,322,321,-1
+gain_evi_x2.0,JP-Tak,start,132,132,0
+gain_evi_x2.0,JP-Tak,maturity,162,161,-1
+gain_evi_x2.0,JP-Tak,senescence,250,253,3
+gain_evi_x2.0,JP-Tak,end,317,316,-1
+gain_evi_x2.0,US-Bar,start,123,123,0
+gain_evi_x2.0,US-Bar,maturity,168,168,0
+gain_evi_x2.0,US-Bar,senescence,250,251,1
+gain_evi_x2.0,US-Bar,end,308,308,0
+gain_evi_x2.0,US-Ha1,start,134,134,0
+gain_evi_x2.0,US-Ha1,maturity,178,178,0
+gain_evi_x2.0,US-Ha1,senescence,241,241,0
+gain_evi_x2.0,US-Ha1,end,313,312,-1
+gain_evi_x2.0,US-MMS,start,117,117,0
+gain_evi_x2.0,US-MMS,maturity,160,160,0
+gain_evi_x2.0,US-MMS,senescence,246,248,2
+gain_evi_x2.0,US-MMS,end,321,321,0
+gain_evi_x2.0,US-Moz,start,107,108,1
+gain_evi_x2.0,US-Moz,maturity,155,155,0
+gain_evi_x2.0,US-Moz,senescence,279,279,0
+gain_evi_x2.0,US-Moz,end,322,321,-1
+gain_evi_x2.0,US-Pfa,start,119,118,-1
+gain_evi_x2.0,US-Pfa,maturity,176,176,0
+gain_evi_x2.0,US-Pfa,senescence,241,241,0
+gain_evi_x2.0,US-Pfa,end,312,313,1
+gain_evi_x2.0,US-UMB,start,134,134,0
+gain_evi_x2.0,US-UMB,maturity,175,175,0
+gain_evi_x2.0,US-UMB,senescence,255,256,1
+gain_evi_x2.0,US-UMB,end,311,310,-1
+gain_evi_x2.0,US-UMd,start,130,130,0
+gain_evi_x2.0,US-UMd,maturity,173,173,0
+gain_evi_x2.0,US-UMd,senescence,262,263,1
+gain_evi_x2.0,US-UMd,end,313,312,-1
+gain_evi_x2.0,US-WCr,start,134,135,1
+gain_evi_x2.0,US-WCr,maturity,178,178,0
+gain_evi_x2.0,US-WCr,senescence,235,231,-4
+gain_evi_x2.0,US-WCr,end,298,299,1
+gain_gpp_x0.5,CA-Oas,start,134,134,0
+gain_gpp_x0.5,CA-Oas,maturity,179,179,0
+gain_gpp_x0.5,CA-Oas,senescence,230,230,0
+gain_gpp_x0.5,CA-Oas,end,289,288,-1
+gain_gpp_x0.5,DK-Sor,start,121,120,-1
+gain_gpp_x0.5,DK-Sor,maturity,161,160,-1
+gain_gpp_x0.5,DK-Sor,senescence,225,221,-4
+gain_gpp_x0.5,DK-Sor,end,319,319,0
+gain_gpp_x0.5,FR-Fon,start,114,114,0
+gain_gpp_x0.5,FR-Fon,maturity,153,153,0
+gain_gpp_x0.5,FR-Fon,senescence,258,253,-5
+gain_gpp_x0.5,FR-Fon,end,324,325,1
+gain_gpp_x0.5,IT-Col,start,134,132,-2
+gain_gpp_x0.5,IT-Col,maturity,175,174,-1
+gain_gpp_x0.5,IT-Col,senescence,205,204,-1
+gain_gpp_x0.5,IT-Col,end,312,312,0
+gain_gpp_x0.5,JP-Api,start,130,130,0
+gain_gpp_x0.5,JP-Api,maturity,161,161,0
+gain_gpp_x0.5,JP-Api,senescence,247,248,1
+gain_gpp_x0.5,JP-Api,end,312,311,-1
+gain_gpp_x0.5,JP-Spp,start,131,127,-4
+gain_gpp_x0.5,JP-Spp,maturity,166,167,1
+gain_gpp_x0.5,JP-Spp,senescence,260,260,0
+gain_gpp_x0.5,JP-Spp,end,324,324,0
+gain_gpp_x0.5,JP-Tak,start,134,133,-1
+gain_gpp_x0.5,JP-Tak,maturity,162,162,0
+gain_gpp_x0.5,JP-Tak,senescence,240,240,0
+gain_gpp_x0.5,JP-Tak,end,316,316,0
+gain_gpp_x0.5,US-Bar,start,126,126,0
+gain_gpp_x0.5,US-Bar,maturity,170,170,0
+gain_gpp_x0.5,US-Bar,senescence,243,243,0
+gain_gpp_x0.5,US-Bar,end,308,308,0
+gain_gpp_x0.5,US-Ha1,start,142,140,-2
+gain_gpp_x0.5,US-Ha1,maturity,179,180,1
+gain_gpp_x0.5,US-Ha1,senescence,225,220,-5
+gain_gpp_x0.5,US-Ha1,end,308,309,1
+gain_gpp_x0.5,US-MMS,start,125,124,-1
+gain_gpp_x0.5,US-MMS,maturity,162,162,0
+gain_gpp_x0.5,US-MMS,senescence,174,175,1
+gain_gpp_x0.5,US-MMS,end,302,302,0
+gain_gpp_x0.5,US-Moz,start,113,114,1
+gain_gpp_x0.5,US-Moz,maturity,156,156,0
+gain_gpp_x0.5,US-Moz,senescence,288,288,0
+gain_gpp_x0.5,US-Moz,end,321,321,0
+gain_gpp_x0.5,US-Pfa,start,113,112,-1
+gain_gpp_x0.5,US-Pfa,maturity,177,176,-1
+gain_gpp_x0.5,US-Pfa,senescence,241,242,1
+gain_gpp_x0.5,US-Pfa,end,315,316,1
+gain_gpp_x0.5,US-UMB,start,139,139,0
+gain_gpp_x0.5,US-UMB,maturity,177,177,0
+gain_gpp_x0.5,US-UMB,senescence,246,247,1
+gain_gpp_x0.5,US-UMB,end,309,308,-1
+gain_gpp_x0.5,US-UMd,start,134,135,1
+gain_gpp_x0.5,US-UMd,maturity,175,175,0
+gain_gpp_x0.5,US-UMd,senescence,257,262,5
+gain_gpp_x0.5,US-UMd,end,311,310,-1
+gain_gpp_x0.5,US-WCr,start,141,137,-4
+gain_gpp_x0.5,US-WCr,maturity,180,181,1
+gain_gpp_x0.5,US-WCr,senescence,220,211,-9
+gain_gpp_x0.5,US-WCr,end,296,298,2
+gain_gpp_x2.0,CA-Oas,start,133,133,0
+gain_gpp_x2.0,CA-Oas,maturity,174,175,1
+gain_gpp_x2.0,CA-Oas,senescence,238,239,1
+gain_gpp_x2.0,CA-Oas,end,293,292,-1
+gain_gpp_x2.0,DK-Sor,start,105,105,0
+gain_gpp_x2.0,DK-Sor,maturity,157,157,0
+gain_gpp_x2.0,DK-Sor,senescence,254,255,1
+gain_gpp_x2.0,DK-Sor,end,325,325,0
+gain_gpp_x2.0,FR-Fon,start,102,102,0
+gain_gpp_x2.0,FR-Fon,maturity,149,149,0
+gain_gpp_x2.0,FR-Fon,senescence,256,257,1
+gain_gpp_x2.0,FR-Fon,end,335,334,-1
+gain_gpp_x2.0,IT-Col,start,119,119,0
+gain_gpp_x2.0,IT-Col,maturity,169,169,0
+gain_gpp_x2.0,IT-Col,senescence,247,248,1
+gain_gpp_x2.0,IT-Col,end,322,321,-1
+gain_gpp_x2.0,JP-Api,start,127,127,0
+gain_gpp_x2.0,JP-Api,maturity,159,159,0
+gain_gpp_x2.0,JP-Api,senescence,257,258,1
+gain_gpp_x2.0,JP-Api,end,315,315,0
+gain_gpp_x2.0,JP-Spp,start,123,123,0
+gain_gpp_x2.0,JP-Spp,maturity,164,164,0
+gain_gpp_x2.0,JP-Spp,senescence,265,266,1
+gain_gpp_x2.0,JP-Spp,end,322,321,-1
+gain_gpp_x2.0,JP-Tak,start,132,132,0
+gain_gpp_x2.0,JP-Tak,maturity,161,161,0
+gain_gpp_x2.0,JP-Tak,senescence,253,254,1
+gain_gpp_x2.0,JP-Tak,end,320,319,-1
+gain_gpp_x2.0,US-Bar,start,123,123,0
+gain_gpp_x2.0,US-Bar,maturity,166,166,0
+gain_gpp_x2.0,US-Bar,senescence,253,253,0
+gain_gpp_x2.0,US-Bar,end,310,310,0
+gain_gpp_x2.0,US-Ha1,start,131,131,0
+gain_gpp_x2.0,US-Ha1,maturity,176,175,-1
+gain_gpp_x2.0,US-Ha1,senescence,251,246,-5
+gain_gpp_x2.0,US-Ha1,end,316,317,1
+gain_gpp_x2.0,US-MMS,start,112,112,0
+gain_gpp_x2.0,US-MMS,maturity,155,155,0
+gain_gpp_x2.0,US-MMS,senescence,252,253,1
+gain_gpp_x2.0,US-MMS,end,323,323,0
+gain_gpp_x2.0,US-Moz,start,106,106,0
+gain_gpp_x2.0,US-Moz,maturity,154,154,0
+gain_gpp_x2.0,US-Moz,senescence,277,278,1
+gain_gpp_x2.0,US-Moz,end,324,323,-1
+gain_gpp_x2.0,US-Pfa,start,119,119,0
+gain_gpp_x2.0,US-Pfa,maturity,176,176,0
+gain_gpp_x2.0,US-Pfa,senescence,240,241,1
+gain_gpp_x2.0,US-Pfa,end,316,316,0
+gain_gpp_x2.0,US-UMB,start,132,132,0
+gain_gpp_x2.0,US-UMB,maturity,173,173,0
+gain_gpp_x2.0,US-UMB,senescence,257,258,1
+gain_gpp_x2.0,US-UMB,end,313,313,0
+gain_gpp_x2.0,US-UMd,start,128,128,0
+gain_gpp_x2.0,US-UMd,maturity,171,171,0
+gain_gpp_x2.0,US-UMd,senescence,262,263,1
+gain_gpp_x2.0,US-UMd,end,315,315,0
+gain_gpp_x2.0,US-WCr,start,134,134,0
+gain_gpp_x2.0,US-WCr,maturity,176,176,0
+gain_gpp_x2.0,US-WCr,senescence,240,241,1
+gain_gpp_x2.0,US-WCr,end,300,299,-1
+gain_nee_x0.5,CA-Oas,start,133,133,0
+gain_nee_x0.5,CA-Oas,maturity,175,175,0
+gain_nee_x0.5,CA-Oas,senescence,238,239,1
+gain_nee_x0.5,CA-Oas,end,292,291,-1
+gain_nee_x0.5,DK-Sor,start,106,106,0
+gain_nee_x0.5,DK-Sor,maturity,158,158,0
+gain_nee_x0.5,DK-Sor,senescence,254,256,2
+gain_nee_x0.5,DK-Sor,end,323,323,0
+gain_nee_x0.5,FR-Fon,start,103,102,-1
+gain_nee_x0.5,FR-Fon,maturity,149,150,1
+gain_nee_x0.5,FR-Fon,senescence,257,258,1
+gain_nee_x0.5,FR-Fon,end,332,332,0
+gain_nee_x0.5,IT-Col,start,119,119,0
+gain_nee_x0.5,IT-Col,maturity,169,169,0
+gain_nee_x0.5,IT-Col,senescence,247,248,1
+gain_nee_x0.5,IT-Col,end,320,319,-1
+gain_nee_x0.5,JP-Api,start,127,127,0
+gain_nee_x0.5,JP-Api,maturity,159,160,1
+gain_nee_x0.5,JP-Api,senescence,256,257,1
+gain_nee_x0.5,JP-Api,end,314,314,0
+gain_nee_x0.5,JP-Spp,start,123,123,0
+gain_nee_x0.5,JP-Spp,maturity,165,165,0
+gain_nee_x0.5,JP-Spp,senescence,265,266,1
+gain_nee_x0.5,JP-Spp,end,322,321,-1
+gain_nee_x0.5,JP-Tak,start,132,133,1
+gain_nee_x0.5,JP-Tak,maturity,161,161,0
+gain_nee_x0.5,JP-Tak,senescence,252,252,0
+gain_nee_x0.5,JP-Tak,end,318,318,0
+gain_nee_x0.5,US-Bar,start,122,122,0
+gain_nee_x0.5,US-Bar,maturity,167,167,0
+gain_nee_x0.5,US-Bar,senescence,252,253,1
+gain_nee_x0.5,US-Bar,end,310,309,-1
+gain_nee_x0.5,US-Ha1,start,131,132,1
+gain_nee_x0.5,US-Ha1,maturity,176,176,0
+gain_nee_x0.5,US-Ha1,senescence,244,251,7
+gain_nee_x0.5,US-Ha1,end,316,314,-2
+gain_nee_x0.5,US-MMS,start,112,112,0
+gain_nee_x0.5,US-MMS,maturity,157,157,0
+gain_nee_x0.5,US-MMS,senescence,253,254,1
+gain_nee_x0.5,US-MMS,end,322,322,0
+gain_nee_x0.5,US-Moz,start,106,106,0
+gain_nee_x0.5,US-Moz,maturity,155,155,0
+gain_nee_x0.5,US-Moz,senescence,277,277,0
+gain_nee_x0.5,US-Moz,end,323,322,-1
+gain_nee_x0.5,US-Pfa,start,117,116,-1
+gain_nee_x0.5,US-Pfa,maturity,176,176,0
+gain_nee_x0.5,US-Pfa,senescence,241,242,1
+gain_nee_x0.5,US-Pfa,end,316,316,0
+gain_nee_x0.5,US-UMB,start,132,132,0
+gain_nee_x0.5,US-UMB,maturity,174,174,0
+gain_nee_x0.5,US-UMB,senescence,256,257,1
+gain_nee_x0.5,US-UMB,end,312,312,0
+gain_nee_x0.5,US-UMd,start,129,129,0
+gain_nee_x0.5,US-UMd,maturity,172,172,0
+gain_nee_x0.5,US-UMd,senescence,263,264,1
+gain_nee_x0.5,US-UMd,end,314,313,-1
+gain_nee_x0.5,US-WCr,start,133,134,1
+gain_nee_x0.5,US-WCr,maturity,176,177,1
+gain_nee_x0.5,US-WCr,senescence,240,241,1
+gain_nee_x0.5,US-WCr,end,299,299,0
+gain_nee_x2.0,CA-Oas,start,136,136,0
+gain_nee_x2.0,CA-Oas,maturity,179,179,0
+gain_nee_x2.0,CA-Oas,senescence,226,227,1
+gain_nee_x2.0,CA-Oas,end,289,288,-1
+gain_nee_x2.0,DK-Sor,start,120,120,0
+gain_nee_x2.0,DK-Sor,maturity,156,158,2
+gain_nee_x2.0,DK-Sor,senescence,184,174,-10
+gain_nee_x2.0,DK-Sor,end,320,319,-1
+gain_nee_x2.0,FR-Fon,start,113,113,0
+gain_nee_x2.0,FR-Fon,maturity,152,152,0
+gain_nee_x2.0,FR-Fon,senescence,247,248,1
+gain_nee_x2.0,FR-Fon,end,324,324,0
+gain_nee_x2.0,IT-Col,start,135,133,-2
+gain_nee_x2.0,IT-Col,maturity,175,175,0
+gain_nee_x2.0,IT-Col,senescence,228,228,0
+gain_nee_x2.0,IT-Col,end,307,306,-1
+gain_nee_x2.0,JP-Api,start,132,132,0
+gain_nee_x2.0,JP-Api,maturity,160,160,0
+gain_nee_x2.0,JP-Api,senescence,247,248,1
+gain_nee_x2.0,JP-Api,end,310,310,0
+gain_nee_x2.0,JP-Spp,start,130,130,0
+gain_nee_x2.0,JP-Spp,maturity,165,165,0
+gain_nee_x2.0,JP-Spp,senescence,257,259,2
+gain_nee_x2.0,JP-Spp,end,321,320,-1
+gain_nee_x2.0,JP-Tak,start,135,135,0
+gain_nee_x2.0,JP-Tak,maturity,162,162,0
+gain_nee_x2.0,JP-Tak,senescence,240,240,0
+gain_nee_x2.0,JP-Tak,end,312,312,0
+gain_nee_x2.0,US-Bar,start,129,129,0
+gain_nee_x2.0,US-Bar,maturity,168,168,0
+gain_nee_x2.0,US-Bar,senescence,241,242,1
+gain_nee_x2.0,US-Bar,end,307,307,0
+gain_nee_x2.0,US-Ha1,start,141,142,1
+gain_nee_x2.0,US-Ha1,maturity,179,178,-1
+gain_nee_x2.0,US-Ha1,senescence,225,228,3
+gain_nee_x2.0,US-Ha1,end,309,308,-1
+gain_nee_x2.0,US-MMS,start,123,123,0
+gain_nee_x2.0,US-MMS,maturity,160,160,0
+gain_nee_x2.0,US-MMS,senescence,196,187,-9
+gain_nee_x2.0,US-MMS,end,315,317,2
+gain_nee_x2.0,US-Moz,start,115,116,1
+gain_nee_x2.0,US-Moz,maturity,155,155,0
+gain_nee_x2.0,US-Moz,senescence,290,289,-1
+gain_nee_x2.0,US-Moz,end,320,319,-1
+gain_nee_x2.0,US-Pfa,start,122,121,-1
+gain_nee_x2.0,US-Pfa,maturity,177,177,0
+gain_nee_x2.0,US-Pfa,senescence,239,240,1
+gain_nee_x2.0,US-Pfa,end,313,313,0
+gain_nee_x2.0,US-UMB,start,140,140,0
+gain_nee_x2.0,US-UMB,maturity,176,176,0
+gain_nee_x2.0,US-UMB,senescence,240,241,1
+gain_nee_x2.0,US-UMB,end,308,308,0
+gain_nee_x2.0,US-UMd,start,137,137,0
+gain_nee_x2.0,US-UMd,maturity,175,175,0
+gain_nee_x2.0,US-UMd,senescence,256,261,5
+gain_nee_x2.0,US-UMd,end,310,309,-1
+gain_nee_x2.0,US-WCr,start,142,143,1
+gain_nee_x2.0,US-WCr,maturity,179,179,0
+gain_nee_x2.0,US-WCr,senescence,221,221,0
+gain_nee_x2.0,US-WCr,end,293,292,-1
+gain_reco_x0.5,CA-Oas,start,133,133,0
+gain_reco_x0.5,CA-Oas,maturity,176,176,0
+gain_reco_x0.5,CA-Oas,senescence,235,237,2
+gain_reco_x0.5,CA-Oas,end,292,290,-2
+gain_reco_x0.5,DK-Sor,start,112,113,1
+gain_reco_x0.5,DK-Sor,maturity,159,159,0
+gain_reco_x0.5,DK-Sor,senescence,256,260,4
+gain_reco_x0.5,DK-Sor,end,323,322,-1
+gain_reco_x0.5,FR-Fon,start,106,106,0
+gain_reco_x0.5,FR-Fon,maturity,150,150,0
+gain_reco_x0.5,FR-Fon,senescence,253,254,1
+gain_reco_x0.5,FR-Fon,end,332,332,0
+gain_reco_x0.5,IT-Col,start,124,124,0
+gain_reco_x0.5,IT-Col,maturity,173,172,-1
+gain_reco_x0.5,IT-Col,senescence,239,242,3
+gain_reco_x0.5,IT-Col,end,319,318,-1
+gain_reco_x0.5,JP-Api,start,128,128,0
+gain_reco_x0.5,JP-Api,maturity,160,160,0
+gain_reco_x0.5,JP-Api,senescence,255,257,2
+gain_reco_x0.5,JP-Api,end,313,313,0
+gain_reco_x0.5,JP-Spp,start,125,125,0
+gain_reco_x0.5,JP-Spp,maturity,164,164,0
+gain_reco_x0.5,JP-Spp,senescence,263,263,0
+gain_reco_x0.5,JP-Spp,end,321,320,-1
+gain_reco_x0.5,JP-Tak,start,133,133,0
+gain_reco_x0.5,JP-Tak,maturity,161,161,0
+gain_reco_x0.5,JP-Tak,senescence,251,252,1
+gain_reco_x0.5,JP-Tak,end,318,317,-1
+gain_reco_x0.5,US-Bar,start,125,125,0
+gain_reco_x0.5,US-Bar,maturity,167,167,0
+gain_reco_x0.5,US-Bar,senescence,251,251,0
+gain_reco_x0.5,US-Bar,end,309,308,-1
+gain_reco_x0.5,US-Ha1,start,135,135,0
+gain_reco_x0.5,US-Ha1,maturity,177,177,0
+gain_reco_x0.5,US-Ha1,senescence,241,242,1
+gain_reco_x0.5,US-Ha1,end,314,314,0
+gain_reco_x0.5,US-MMS,start,118,117,-1
+gain_reco_x0.5,US-MMS,maturity,159,159,0
+gain_reco_x0.5,US-MMS,senescence,246,248,2
+gain_reco_x0.5,US-MMS,end,321,320,-1
+gain_reco_x0.5,US-Moz,start,109,109,0
+gain_reco_x0.5,US-Moz,maturity,155,155,0
+gain_reco_x0.5,US-Moz,senescence,280,280,0
+gain_reco_x0.5,US-Moz,end,322,321,-1
+gain_reco_x0.5,US-Pfa,start,122,121,-1
+gain_reco_x0.5,US-Pfa,maturity,176,176,0
+gain_reco_x0.5,US-Pfa,senescence,240,241,1
+gain_reco_x0.5,US-Pfa,end,313,313,0
+gain_reco_x0.5,US-UMB,start,135,135,0
+gain_reco_x0.5,US-UMB,maturity,174,174,0
+gain_reco_x0.5,US-UMB,senescence,252,253,1
+gain_reco_x0.5,US-UMB,end,312,311,-1
+gain_reco_x0.5,US-UMd,start,131,131,0
+gain_reco_x0.5,US-UMd,maturity,173,173,0
+gain_reco_x0.5,US-UMd,senescence,261,262,1
+gain_reco_x0.5,US-UMd,end,313,312,-1
+gain_reco_x0.5,US-WCr,start,135,137,2
+gain_reco_x0.5,US-WCr,maturity,178,178,0
+gain_reco_x0.5,US-WCr,senescence,234,233,-1
+gain_reco_x0.5,US-WCr,end,298,298,0
+gain_reco_x2.0,CA-Oas,start,132,132,0
+gain_reco_x2.0,CA-Oas,maturity,177,177,0
+gain_reco_x2.0,CA-Oas,senescence,234,235,1
+gain_reco_x2.0,CA-Oas,end,293,292,-1
+gain_reco_x2.0,DK-Sor,start,109,109,0
+gain_reco_x2.0,DK-Sor,maturity,159,159,0
+gain_reco_x2.0,DK-Sor,senescence,249,251,2
+gain_reco_x2.0,DK-Sor,end,323,323,0
+gain_reco_x2.0,FR-Fon,start,106,106,0
+gain_reco_x2.0,FR-Fon,maturity,152,152,0
+gain_reco_x2.0,FR-Fon,senescence,255,255,0
+gain_reco_x2.0,FR-Fon,end,330,329,-1
+gain_reco_x2.0,IT-Col,start,124,124,0
+gain_reco_x2.0,IT-Col,maturity,172,172,0
+gain_reco_x2.0,IT-Col,senescence,236,237,1
+gain_reco_x2.0,IT-Col,end,317,317,0
+gain_reco_x2.0,JP-Api,start,128,127,-1
+gain_reco_x2.0,JP-Api,maturity,160,160,0
+gain_reco_x2.0,JP-Api,senescence,253,253,0
+gain_reco_x2.0,JP-Api,end,315,314,-1
+gain_reco_x2.0,JP-Spp,start,122,123,1
+gain_reco_x2.0,JP-Spp,maturity,166,166,0
+gain_reco_x2.0,JP-Spp,senescence,263,264,1
+gain_reco_x2.0,JP-Spp,end,326,325,-1
+gain_reco_x2.0,JP-Tak,start,133,133,0
+gain_reco_x2.0,JP-Tak,maturity,162,161,-1
+gain_reco_x2.0,JP-Tak,senescence,246,249,3
+gain_reco_x2.0,JP-Tak,end,319,317,-2
+gain_reco_x2.0,US-Bar,start,120,120,0
+gain_reco_x2.0,US-Bar,maturity,169,169,0
+gain_reco_x2.0,US-Bar,senescence,248,248,0
+gain_reco_x2.0,US-Bar,end,312,312,0
+gain_reco_x2.0,US-Ha1,start,132,131,-1
+gain_reco_x2.0,US-Ha1,maturity,178,178,0
+gain_reco_x2.0,US-Ha1,senescence,234,234,0
+gain_reco_x2.0,US-Ha1,end,317,317,0
+gain_reco_x2.0,US-MMS,start,117,117,0
+gain_reco_x2.0,US-MMS,maturity,160,160,0
+gain_reco_x2.0,US-MMS,senescence,246,245,-1
+gain_reco_x2.0,US-MMS,end,322,322,0
+gain_reco_x2.0,US-Moz,start,107,107,0
+gain_reco_x2.0,US-Moz,maturity,156,156,0
+gain_reco_x2.0,US-Moz,senescence,278,278,0
+gain_reco_x2.0,US-Moz,end,323,323,0
+gain_reco_x2.0,US-Pfa,start,107,107,0
+gain_reco_x2.0,US-Pfa,maturity,177,177,0
+gain_reco_x2.0,US-Pfa,senescence,243,244,1
+gain_reco_x2.0,US-Pfa,end,319,319,0
+gain_reco_x2.0,US-UMB,start,133,133,0
+gain_reco_x2.0,US-UMB,maturity,175,175,0
+gain_reco_x2.0,US-UMB,senescence,254,255,1
+gain_reco_x2.0,US-UMB,end,313,312,-1
+gain_reco_x2.0,US-UMd,start,128,127,-1
+gain_reco_x2.0,US-UMd,maturity,174,172,-2
+gain_reco_x2.0,US-UMd,senescence,260,237,-23
+gain_reco_x2.0,US-UMd,end,315,322,7
+gain_reco_x2.0,US-WCr,start,130,130,0
+gain_reco_x2.0,US-WCr,maturity,180,180,0
+gain_reco_x2.0,US-WCr,senescence,218,218,0
+gain_reco_x2.0,US-WCr,end,307,307,0
+pitch_direction_flipped,CA-Oas,start,134,134,0
+pitch_direction_flipped,CA-Oas,maturity,176,176,0
+pitch_direction_flipped,CA-Oas,senescence,236,237,1
+pitch_direction_flipped,CA-Oas,end,291,290,-1
+pitch_direction_flipped,DK-Sor,start,112,112,0
+pitch_direction_flipped,DK-Sor,maturity,159,159,0
+pitch_direction_flipped,DK-Sor,senescence,252,255,3
+pitch_direction_flipped,DK-Sor,end,322,322,0
+pitch_direction_flipped,FR-Fon,start,109,109,0
+pitch_direction_flipped,FR-Fon,maturity,151,151,0
+pitch_direction_flipped,FR-Fon,senescence,251,252,1
+pitch_direction_flipped,FR-Fon,end,332,332,0
+pitch_direction_flipped,IT-Col,start,126,126,0
+pitch_direction_flipped,IT-Col,maturity,173,173,0
+pitch_direction_flipped,IT-Col,senescence,230,231,1
+pitch_direction_flipped,IT-Col,end,319,319,0
+pitch_direction_flipped,JP-Api,start,129,129,0
+pitch_direction_flipped,JP-Api,maturity,159,159,0
+pitch_direction_flipped,JP-Api,senescence,252,254,2
+pitch_direction_flipped,JP-Api,end,314,313,-1
+pitch_direction_flipped,JP-Spp,start,125,125,0
+pitch_direction_flipped,JP-Spp,maturity,164,164,0
+pitch_direction_flipped,JP-Spp,senescence,265,266,1
+pitch_direction_flipped,JP-Spp,end,321,320,-1
+pitch_direction_flipped,JP-Tak,start,133,133,0
+pitch_direction_flipped,JP-Tak,maturity,162,162,0
+pitch_direction_flipped,JP-Tak,senescence,250,251,1
+pitch_direction_flipped,JP-Tak,end,317,317,0
+pitch_direction_flipped,US-Bar,start,125,125,0
+pitch_direction_flipped,US-Bar,maturity,167,167,0
+pitch_direction_flipped,US-Bar,senescence,251,251,0
+pitch_direction_flipped,US-Bar,end,309,309,0
+pitch_direction_flipped,US-Ha1,start,134,133,-1
+pitch_direction_flipped,US-Ha1,maturity,177,178,1
+pitch_direction_flipped,US-Ha1,senescence,240,240,0
+pitch_direction_flipped,US-Ha1,end,314,313,-1
+pitch_direction_flipped,US-MMS,start,118,118,0
+pitch_direction_flipped,US-MMS,maturity,159,159,0
+pitch_direction_flipped,US-MMS,senescence,252,252,0
+pitch_direction_flipped,US-MMS,end,321,321,0
+pitch_direction_flipped,US-Moz,start,107,107,0
+pitch_direction_flipped,US-Moz,maturity,155,155,0
+pitch_direction_flipped,US-Moz,senescence,279,279,0
+pitch_direction_flipped,US-Moz,end,323,322,-1
+pitch_direction_flipped,US-Pfa,start,118,117,-1
+pitch_direction_flipped,US-Pfa,maturity,176,176,0
+pitch_direction_flipped,US-Pfa,senescence,240,242,2
+pitch_direction_flipped,US-Pfa,end,315,315,0
+pitch_direction_flipped,US-UMB,start,137,137,0
+pitch_direction_flipped,US-UMB,maturity,176,175,-1
+pitch_direction_flipped,US-UMB,senescence,253,253,0
+pitch_direction_flipped,US-UMB,end,312,312,0
+pitch_direction_flipped,US-UMd,start,129,129,0
+pitch_direction_flipped,US-UMd,maturity,174,174,0
+pitch_direction_flipped,US-UMd,senescence,261,262,1
+pitch_direction_flipped,US-UMd,end,313,312,-1
+pitch_direction_flipped,US-WCr,start,132,132,0
+pitch_direction_flipped,US-WCr,maturity,181,182,1
+pitch_direction_flipped,US-WCr,senescence,234,236,2
+pitch_direction_flipped,US-WCr,end,297,296,-1
+pitch_fixed,CA-Oas,start,134,134,0
+pitch_fixed,CA-Oas,maturity,176,176,0
+pitch_fixed,CA-Oas,senescence,236,237,1
+pitch_fixed,CA-Oas,end,291,290,-1
+pitch_fixed,DK-Sor,start,112,112,0
+pitch_fixed,DK-Sor,maturity,160,160,0
+pitch_fixed,DK-Sor,senescence,255,257,2
+pitch_fixed,DK-Sor,end,322,322,0
+pitch_fixed,FR-Fon,start,107,107,0
+pitch_fixed,FR-Fon,maturity,152,152,0
+pitch_fixed,FR-Fon,senescence,257,258,1
+pitch_fixed,FR-Fon,end,331,331,0
+pitch_fixed,IT-Col,start,126,126,0
+pitch_fixed,IT-Col,maturity,172,172,0
+pitch_fixed,IT-Col,senescence,239,237,-2
+pitch_fixed,IT-Col,end,318,318,0
+pitch_fixed,JP-Api,start,129,128,-1
+pitch_fixed,JP-Api,maturity,160,160,0
+pitch_fixed,JP-Api,senescence,253,254,1
+pitch_fixed,JP-Api,end,313,313,0
+pitch_fixed,JP-Spp,start,125,125,0
+pitch_fixed,JP-Spp,maturity,164,164,0
+pitch_fixed,JP-Spp,senescence,265,266,1
+pitch_fixed,JP-Spp,end,321,321,0
+pitch_fixed,JP-Tak,start,133,133,0
+pitch_fixed,JP-Tak,maturity,162,161,-1
+pitch_fixed,JP-Tak,senescence,249,249,0
+pitch_fixed,JP-Tak,end,317,317,0
+pitch_fixed,US-Bar,start,124,124,0
+pitch_fixed,US-Bar,maturity,167,167,0
+pitch_fixed,US-Bar,senescence,250,251,1
+pitch_fixed,US-Bar,end,309,309,0
+pitch_fixed,US-Ha1,start,135,135,0
+pitch_fixed,US-Ha1,maturity,178,178,0
+pitch_fixed,US-Ha1,senescence,241,240,-1
+pitch_fixed,US-Ha1,end,314,314,0
+pitch_fixed,US-MMS,start,118,118,0
+pitch_fixed,US-MMS,maturity,160,160,0
+pitch_fixed,US-MMS,senescence,241,243,2
+pitch_fixed,US-MMS,end,322,322,0
+pitch_fixed,US-Moz,start,107,107,0
+pitch_fixed,US-Moz,maturity,155,155,0
+pitch_fixed,US-Moz,senescence,279,279,0
+pitch_fixed,US-Moz,end,322,322,0
+pitch_fixed,US-Pfa,start,118,117,-1
+pitch_fixed,US-Pfa,maturity,176,176,0
+pitch_fixed,US-Pfa,senescence,240,241,1
+pitch_fixed,US-Pfa,end,315,315,0
+pitch_fixed,US-UMB,start,136,136,0
+pitch_fixed,US-UMB,maturity,175,175,0
+pitch_fixed,US-UMB,senescence,252,253,1
+pitch_fixed,US-UMB,end,312,312,0
+pitch_fixed,US-UMd,start,130,130,0
+pitch_fixed,US-UMd,maturity,173,173,0
+pitch_fixed,US-UMd,senescence,260,261,1
+pitch_fixed,US-UMd,end,313,313,0
+pitch_fixed,US-WCr,start,136,135,-1
+pitch_fixed,US-WCr,maturity,177,177,0
+pitch_fixed,US-WCr,senescence,237,238,1
+pitch_fixed,US-WCr,end,297,296,-1
+pitch_half_range,CA-Oas,start,134,134,0
+pitch_half_range,CA-Oas,maturity,176,176,0
+pitch_half_range,CA-Oas,senescence,236,237,1
+pitch_half_range,CA-Oas,end,291,290,-1
+pitch_half_range,DK-Sor,start,112,111,-1
+pitch_half_range,DK-Sor,maturity,160,160,0
+pitch_half_range,DK-Sor,senescence,257,260,3
+pitch_half_range,DK-Sor,end,321,321,0
+pitch_half_range,FR-Fon,start,109,109,0
+pitch_half_range,FR-Fon,maturity,151,151,0
+pitch_half_range,FR-Fon,senescence,261,261,0
+pitch_half_range,FR-Fon,end,331,331,0
+pitch_half_range,IT-Col,start,128,128,0
+pitch_half_range,IT-Col,maturity,172,172,0
+pitch_half_range,IT-Col,senescence,239,240,1
+pitch_half_range,IT-Col,end,319,318,-1
+pitch_half_range,JP-Api,start,129,129,0
+pitch_half_range,JP-Api,maturity,160,160,0
+pitch_half_range,JP-Api,senescence,254,256,2
+pitch_half_range,JP-Api,end,313,313,0
+pitch_half_range,JP-Spp,start,124,124,0
+pitch_half_range,JP-Spp,maturity,165,165,0
+pitch_half_range,JP-Spp,senescence,265,266,1
+pitch_half_range,JP-Spp,end,321,321,0
+pitch_half_range,JP-Tak,start,134,133,-1
+pitch_half_range,JP-Tak,maturity,161,162,1
+pitch_half_range,JP-Tak,senescence,250,250,0
+pitch_half_range,JP-Tak,end,317,317,0
+pitch_half_range,US-Bar,start,124,124,0
+pitch_half_range,US-Bar,maturity,168,168,0
+pitch_half_range,US-Bar,senescence,250,251,1
+pitch_half_range,US-Bar,end,309,308,-1
+pitch_half_range,US-Ha1,start,134,134,0
+pitch_half_range,US-Ha1,maturity,177,177,0
+pitch_half_range,US-Ha1,senescence,236,236,0
+pitch_half_range,US-Ha1,end,315,315,0
+pitch_half_range,US-MMS,start,117,118,1
+pitch_half_range,US-MMS,maturity,159,159,0
+pitch_half_range,US-MMS,senescence,240,240,0
+pitch_half_range,US-MMS,end,322,322,0
+pitch_half_range,US-Moz,start,108,108,0
+pitch_half_range,US-Moz,maturity,155,155,0
+pitch_half_range,US-Moz,senescence,280,280,0
+pitch_half_range,US-Moz,end,322,322,0
+pitch_half_range,US-Pfa,start,118,117,-1
+pitch_half_range,US-Pfa,maturity,176,176,0
+pitch_half_range,US-Pfa,senescence,241,241,0
+pitch_half_range,US-Pfa,end,315,315,0
+pitch_half_range,US-UMB,start,136,136,0
+pitch_half_range,US-UMB,maturity,175,175,0
+pitch_half_range,US-UMB,senescence,252,253,1
+pitch_half_range,US-UMB,end,312,312,0
+pitch_half_range,US-UMd,start,130,130,0
+pitch_half_range,US-UMd,maturity,173,173,0
+pitch_half_range,US-UMd,senescence,261,262,1
+pitch_half_range,US-UMd,end,313,313,0
+pitch_half_range,US-WCr,start,135,136,1
+pitch_half_range,US-WCr,maturity,177,177,0
+pitch_half_range,US-WCr,senescence,237,237,0
+pitch_half_range,US-WCr,end,297,297,0
+pitch_octave_up,CA-Oas,start,135,135,0
+pitch_octave_up,CA-Oas,maturity,176,176,0
+pitch_octave_up,CA-Oas,senescence,236,237,1
+pitch_octave_up,CA-Oas,end,291,291,0
+pitch_octave_up,DK-Sor,start,111,110,-1
+pitch_octave_up,DK-Sor,maturity,159,160,1
+pitch_octave_up,DK-Sor,senescence,246,251,5
+pitch_octave_up,DK-Sor,end,323,322,-1
+pitch_octave_up,FR-Fon,start,107,107,0
+pitch_octave_up,FR-Fon,maturity,152,152,0
+pitch_octave_up,FR-Fon,senescence,257,257,0
+pitch_octave_up,FR-Fon,end,331,330,-1
+pitch_octave_up,IT-Col,start,126,126,0
+pitch_octave_up,IT-Col,maturity,172,172,0
+pitch_octave_up,IT-Col,senescence,243,243,0
+pitch_octave_up,IT-Col,end,318,317,-1
+pitch_octave_up,JP-Api,start,129,129,0
+pitch_octave_up,JP-Api,maturity,160,160,0
+pitch_octave_up,JP-Api,senescence,254,255,1
+pitch_octave_up,JP-Api,end,312,312,0
+pitch_octave_up,JP-Spp,start,126,126,0
+pitch_octave_up,JP-Spp,maturity,163,163,0
+pitch_octave_up,JP-Spp,senescence,264,265,1
+pitch_octave_up,JP-Spp,end,322,321,-1
+pitch_octave_up,JP-Tak,start,133,133,0
+pitch_octave_up,JP-Tak,maturity,161,161,0
+pitch_octave_up,JP-Tak,senescence,246,247,1
+pitch_octave_up,JP-Tak,end,318,318,0
+pitch_octave_up,US-Bar,start,125,125,0
+pitch_octave_up,US-Bar,maturity,168,168,0
+pitch_octave_up,US-Bar,senescence,251,252,1
+pitch_octave_up,US-Bar,end,309,308,-1
+pitch_octave_up,US-Ha1,start,135,134,-1
+pitch_octave_up,US-Ha1,maturity,178,177,-1
+pitch_octave_up,US-Ha1,senescence,240,237,-3
+pitch_octave_up,US-Ha1,end,315,315,0
+pitch_octave_up,US-MMS,start,117,118,1
+pitch_octave_up,US-MMS,maturity,159,160,1
+pitch_octave_up,US-MMS,senescence,243,246,3
+pitch_octave_up,US-MMS,end,322,321,-1
+pitch_octave_up,US-Moz,start,108,108,0
+pitch_octave_up,US-Moz,maturity,155,155,0
+pitch_octave_up,US-Moz,senescence,279,279,0
+pitch_octave_up,US-Moz,end,323,322,-1
+pitch_octave_up,US-Pfa,start,118,117,-1
+pitch_octave_up,US-Pfa,maturity,176,176,0
+pitch_octave_up,US-Pfa,senescence,239,241,2
+pitch_octave_up,US-Pfa,end,315,315,0
+pitch_octave_up,US-UMB,start,136,135,-1
+pitch_octave_up,US-UMB,maturity,176,175,-1
+pitch_octave_up,US-UMB,senescence,252,251,-1
+pitch_octave_up,US-UMB,end,312,312,0
+pitch_octave_up,US-UMd,start,130,130,0
+pitch_octave_up,US-UMd,maturity,172,172,0
+pitch_octave_up,US-UMd,senescence,257,259,2
+pitch_octave_up,US-UMd,end,314,313,-1
+pitch_octave_up,US-WCr,start,135,136,1
+pitch_octave_up,US-WCr,maturity,178,178,0
+pitch_octave_up,US-WCr,senescence,234,231,-3
+pitch_octave_up,US-WCr,end,298,298,0
+reference,CA-Oas,start,134,133,-1
+reference,CA-Oas,maturity,176,176,0
+reference,CA-Oas,senescence,236,236,0
+reference,CA-Oas,end,291,290,-1
+reference,DK-Sor,start,113,112,-1
+reference,DK-Sor,maturity,159,159,0
+reference,DK-Sor,senescence,254,255,1
+reference,DK-Sor,end,322,322,0
+reference,FR-Fon,start,107,107,0
+reference,FR-Fon,maturity,150,151,1
+reference,FR-Fon,senescence,254,254,0
+reference,FR-Fon,end,331,331,0
+reference,IT-Col,start,125,124,-1
+reference,IT-Col,maturity,173,172,-1
+reference,IT-Col,senescence,242,238,-4
+reference,IT-Col,end,318,318,0
+reference,JP-Api,start,128,128,0
+reference,JP-Api,maturity,160,160,0
+reference,JP-Api,senescence,254,255,1
+reference,JP-Api,end,313,313,0
+reference,JP-Spp,start,125,125,0
+reference,JP-Spp,maturity,165,165,0
+reference,JP-Spp,senescence,262,263,1
+reference,JP-Spp,end,322,321,-1
+reference,JP-Tak,start,133,133,0
+reference,JP-Tak,maturity,161,161,0
+reference,JP-Tak,senescence,251,250,-1
+reference,JP-Tak,end,317,317,0
+reference,US-Bar,start,124,124,0
+reference,US-Bar,maturity,168,168,0
+reference,US-Bar,senescence,250,250,0
+reference,US-Bar,end,309,309,0
+reference,US-Ha1,start,135,135,0
+reference,US-Ha1,maturity,177,177,0
+reference,US-Ha1,senescence,240,240,0
+reference,US-Ha1,end,314,314,0
+reference,US-MMS,start,118,118,0
+reference,US-MMS,maturity,160,160,0
+reference,US-MMS,senescence,245,247,2
+reference,US-MMS,end,321,320,-1
+reference,US-Moz,start,109,109,0
+reference,US-Moz,maturity,155,155,0
+reference,US-Moz,senescence,279,279,0
+reference,US-Moz,end,322,322,0
+reference,US-Pfa,start,118,117,-1
+reference,US-Pfa,maturity,176,176,0
+reference,US-Pfa,senescence,241,242,1
+reference,US-Pfa,end,315,315,0
+reference,US-UMB,start,135,135,0
+reference,US-UMB,maturity,175,175,0
+reference,US-UMB,senescence,254,255,1
+reference,US-UMB,end,311,310,-1
+reference,US-UMd,start,131,131,0
+reference,US-UMd,maturity,173,173,0
+reference,US-UMd,senescence,261,262,1
+reference,US-UMd,end,313,312,-1
+reference,US-WCr,start,136,137,1
+reference,US-WCr,maturity,178,178,0
+reference,US-WCr,senescence,233,232,-1
+reference,US-WCr,end,298,299,1
+waveform_add2,CA-Oas,start,134,133,-1
+waveform_add2,CA-Oas,maturity,176,176,0
+waveform_add2,CA-Oas,senescence,236,236,0
+waveform_add2,CA-Oas,end,291,291,0
+waveform_add2,DK-Sor,start,112,112,0
+waveform_add2,DK-Sor,maturity,159,159,0
+waveform_add2,DK-Sor,senescence,254,255,1
+waveform_add2,DK-Sor,end,323,322,-1
+waveform_add2,FR-Fon,start,107,106,-1
+waveform_add2,FR-Fon,maturity,151,151,0
+waveform_add2,FR-Fon,senescence,254,255,1
+waveform_add2,FR-Fon,end,331,331,0
+waveform_add2,IT-Col,start,124,125,1
+waveform_add2,IT-Col,maturity,172,173,1
+waveform_add2,IT-Col,senescence,236,239,3
+waveform_add2,IT-Col,end,319,317,-2
+waveform_add2,JP-Api,start,128,128,0
+waveform_add2,JP-Api,maturity,160,160,0
+waveform_add2,JP-Api,senescence,254,255,1
+waveform_add2,JP-Api,end,313,313,0
+waveform_add2,JP-Spp,start,125,125,0
+waveform_add2,JP-Spp,maturity,165,165,0
+waveform_add2,JP-Spp,senescence,262,263,1
+waveform_add2,JP-Spp,end,322,321,-1
+waveform_add2,JP-Tak,start,133,133,0
+waveform_add2,JP-Tak,maturity,161,161,0
+waveform_add2,JP-Tak,senescence,251,250,-1
+waveform_add2,JP-Tak,end,317,317,0
+waveform_add2,US-Bar,start,124,124,0
+waveform_add2,US-Bar,maturity,168,168,0
+waveform_add2,US-Bar,senescence,249,250,1
+waveform_add2,US-Bar,end,309,309,0
+waveform_add2,US-Ha1,start,135,134,-1
+waveform_add2,US-Ha1,maturity,178,178,0
+waveform_add2,US-Ha1,senescence,239,238,-1
+waveform_add2,US-Ha1,end,314,315,1
+waveform_add2,US-MMS,start,119,119,0
+waveform_add2,US-MMS,maturity,160,160,0
+waveform_add2,US-MMS,senescence,245,247,2
+waveform_add2,US-MMS,end,321,320,-1
+waveform_add2,US-Moz,start,109,109,0
+waveform_add2,US-Moz,maturity,155,155,0
+waveform_add2,US-Moz,senescence,279,279,0
+waveform_add2,US-Moz,end,323,322,-1
+waveform_add2,US-Pfa,start,118,117,-1
+waveform_add2,US-Pfa,maturity,177,176,-1
+waveform_add2,US-Pfa,senescence,241,242,1
+waveform_add2,US-Pfa,end,315,315,0
+waveform_add2,US-UMB,start,135,135,0
+waveform_add2,US-UMB,maturity,175,175,0
+waveform_add2,US-UMB,senescence,254,255,1
+waveform_add2,US-UMB,end,311,311,0
+waveform_add2,US-UMd,start,131,131,0
+waveform_add2,US-UMd,maturity,173,173,0
+waveform_add2,US-UMd,senescence,261,262,1
+waveform_add2,US-UMd,end,313,312,-1
+waveform_add2,US-WCr,start,136,137,1
+waveform_add2,US-WCr,maturity,177,178,1
+waveform_add2,US-WCr,senescence,234,232,-2
+waveform_add2,US-WCr,end,298,299,1
+waveform_pad,CA-Oas,start,134,134,0
+waveform_pad,CA-Oas,maturity,176,177,1
+waveform_pad,CA-Oas,senescence,232,234,2
+waveform_pad,CA-Oas,end,291,290,-1
+waveform_pad,DK-Sor,start,114,114,0
+waveform_pad,DK-Sor,maturity,160,160,0
+waveform_pad,DK-Sor,senescence,270,271,1
+waveform_pad,DK-Sor,end,319,319,0
+waveform_pad,FR-Fon,start,108,109,1
+waveform_pad,FR-Fon,maturity,152,152,0
+waveform_pad,FR-Fon,senescence,251,252,1
+waveform_pad,FR-Fon,end,331,331,0
+waveform_pad,IT-Col,start,128,128,0
+waveform_pad,IT-Col,maturity,171,171,0
+waveform_pad,IT-Col,senescence,237,239,2
+waveform_pad,IT-Col,end,317,316,-1
+waveform_pad,JP-Api,start,128,128,0
+waveform_pad,JP-Api,maturity,162,162,0
+waveform_pad,JP-Api,senescence,253,255,2
+waveform_pad,JP-Api,end,313,313,0
+waveform_pad,JP-Spp,start,126,126,0
+waveform_pad,JP-Spp,maturity,160,160,0
+waveform_pad,JP-Spp,senescence,264,264,0
+waveform_pad,JP-Spp,end,321,320,-1
+waveform_pad,JP-Tak,start,134,134,0
+waveform_pad,JP-Tak,maturity,161,161,0
+waveform_pad,JP-Tak,senescence,249,250,1
+waveform_pad,JP-Tak,end,314,314,0
+waveform_pad,US-Bar,start,126,126,0
+waveform_pad,US-Bar,maturity,169,169,0
+waveform_pad,US-Bar,senescence,255,256,1
+waveform_pad,US-Bar,end,308,307,-1
+waveform_pad,US-Ha1,start,138,138,0
+waveform_pad,US-Ha1,maturity,178,178,0
+waveform_pad,US-Ha1,senescence,232,233,1
+waveform_pad,US-Ha1,end,314,313,-1
+waveform_pad,US-MMS,start,120,120,0
+waveform_pad,US-MMS,maturity,160,160,0
+waveform_pad,US-MMS,senescence,225,226,1
+waveform_pad,US-MMS,end,320,320,0
+waveform_pad,US-Moz,start,109,107,-2
+waveform_pad,US-Moz,maturity,157,157,0
+waveform_pad,US-Moz,senescence,279,277,-2
+waveform_pad,US-Moz,end,322,321,-1
+waveform_pad,US-Pfa,start,118,118,0
+waveform_pad,US-Pfa,maturity,175,174,-1
+waveform_pad,US-Pfa,senescence,236,236,0
+waveform_pad,US-Pfa,end,314,314,0
+waveform_pad,US-UMB,start,136,136,0
+waveform_pad,US-UMB,maturity,175,175,0
+waveform_pad,US-UMB,senescence,254,255,1
+waveform_pad,US-UMB,end,311,311,0
+waveform_pad,US-UMd,start,136,134,-2
+waveform_pad,US-UMd,maturity,172,172,0
+waveform_pad,US-UMd,senescence,266,266,0
+waveform_pad,US-UMd,end,313,312,-1
+waveform_pad,US-WCr,start,135,136,1
+waveform_pad,US-WCr,maturity,179,180,1
+waveform_pad,US-WCr,senescence,236,232,-4
+waveform_pad,US-WCr,end,296,296,0
+without_evi,CA-Oas,start,133,133,0
+without_evi,CA-Oas,maturity,176,176,0
+without_evi,CA-Oas,senescence,235,236,1
+without_evi,CA-Oas,end,292,291,-1
+without_evi,DK-Sor,start,112,111,-1
+without_evi,DK-Sor,maturity,160,159,-1
+without_evi,DK-Sor,senescence,255,248,-7
+without_evi,DK-Sor,end,323,323,0
+without_evi,FR-Fon,start,107,107,0
+without_evi,FR-Fon,maturity,150,150,0
+without_evi,FR-Fon,senescence,254,255,1
+without_evi,FR-Fon,end,331,330,-1
+without_evi,IT-Col,start,126,125,-1
+without_evi,IT-Col,maturity,173,173,0
+without_evi,IT-Col,senescence,239,238,-1
+without_evi,IT-Col,end,318,318,0
+without_evi,JP-Api,start,129,129,0
+without_evi,JP-Api,maturity,160,160,0
+without_evi,JP-Api,senescence,254,255,1
+without_evi,JP-Api,end,313,313,0
+without_evi,JP-Spp,start,126,126,0
+without_evi,JP-Spp,maturity,165,165,0
+without_evi,JP-Spp,senescence,262,263,1
+without_evi,JP-Spp,end,322,321,-1
+without_evi,JP-Tak,start,133,134,1
+without_evi,JP-Tak,maturity,161,161,0
+without_evi,JP-Tak,senescence,247,251,4
+without_evi,JP-Tak,end,317,317,0
+without_evi,US-Bar,start,124,124,0
+without_evi,US-Bar,maturity,168,168,0
+without_evi,US-Bar,senescence,249,250,1
+without_evi,US-Bar,end,310,309,-1
+without_evi,US-Ha1,start,135,134,-1
+without_evi,US-Ha1,maturity,178,178,0
+without_evi,US-Ha1,senescence,239,237,-2
+without_evi,US-Ha1,end,315,315,0
+without_evi,US-MMS,start,118,118,0
+without_evi,US-MMS,maturity,159,160,1
+without_evi,US-MMS,senescence,245,247,2
+without_evi,US-MMS,end,321,320,-1
+without_evi,US-Moz,start,110,110,0
+without_evi,US-Moz,maturity,155,155,0
+without_evi,US-Moz,senescence,279,279,0
+without_evi,US-Moz,end,323,322,-1
+without_evi,US-Pfa,start,117,117,0
+without_evi,US-Pfa,maturity,177,177,0
+without_evi,US-Pfa,senescence,241,242,1
+without_evi,US-Pfa,end,317,316,-1
+without_evi,US-UMB,start,135,135,0
+without_evi,US-UMB,maturity,175,175,0
+without_evi,US-UMB,senescence,252,253,1
+without_evi,US-UMB,end,312,312,0
+without_evi,US-UMd,start,131,131,0
+without_evi,US-UMd,maturity,173,173,0
+without_evi,US-UMd,senescence,260,262,2
+without_evi,US-UMd,end,314,313,-1
+without_evi,US-WCr,start,137,137,0
+without_evi,US-WCr,maturity,178,178,0
+without_evi,US-WCr,senescence,232,232,0
+without_evi,US-WCr,end,299,298,-1
+without_gpp,CA-Oas,start,138,138,0
+without_gpp,CA-Oas,maturity,181,181,0
+without_gpp,CA-Oas,senescence,223,224,1
+without_gpp,CA-Oas,end,283,283,0
+without_gpp,DK-Sor,start,124,120,-4
+without_gpp,DK-Sor,maturity,159,160,1
+without_gpp,DK-Sor,senescence,175,180,5
+without_gpp,DK-Sor,end,294,287,-7
+without_gpp,FR-Fon,start,120,120,0
+without_gpp,FR-Fon,maturity,153,153,0
+without_gpp,FR-Fon,senescence,168,169,1
+without_gpp,FR-Fon,end,309,313,4
+without_gpp,IT-Col,start,142,139,-3
+without_gpp,IT-Col,maturity,175,174,-1
+without_gpp,IT-Col,senescence,191,195,4
+without_gpp,IT-Col,end,292,287,-5
+without_gpp,JP-Api,start,132,132,0
+without_gpp,JP-Api,maturity,163,163,0
+without_gpp,JP-Api,senescence,237,238,1
+without_gpp,JP-Api,end,304,303,-1
+without_gpp,JP-Spp,start,127,127,0
+without_gpp,JP-Spp,maturity,169,169,0
+without_gpp,JP-Spp,senescence,271,271,0
+without_gpp,JP-Spp,end,329,329,0
+without_gpp,JP-Tak,start,134,134,0
+without_gpp,JP-Tak,maturity,165,166,1
+without_gpp,JP-Tak,senescence,229,228,-1
+without_gpp,JP-Tak,end,305,304,-1
+without_gpp,US-Bar,start,130,120,-10
+without_gpp,US-Bar,maturity,171,172,1
+without_gpp,US-Bar,senescence,230,218,-12
+without_gpp,US-Bar,end,307,313,6
+without_gpp,US-Ha1,start,147,147,0
+without_gpp,US-Ha1,maturity,181,181,0
+without_gpp,US-Ha1,senescence,203,202,-1
+without_gpp,US-Ha1,end,294,295,1
+without_gpp,US-MMS,start,129,130,1
+without_gpp,US-MMS,maturity,162,162,0
+without_gpp,US-MMS,senescence,175,175,0
+without_gpp,US-MMS,end,280,278,-2
+without_gpp,US-Moz,start,118,117,-1
+without_gpp,US-Moz,maturity,158,158,0
+without_gpp,US-Moz,senescence,164,362,198
+without_gpp,US-Moz,end,284,321,37
+without_gpp,US-Pfa,start,103,100,-3
+without_gpp,US-Pfa,maturity,175,175,0
+without_gpp,US-Pfa,senescence,240,241,1
+without_gpp,US-Pfa,end,316,317,1
+without_gpp,US-UMB,start,147,147,0
+without_gpp,US-UMB,maturity,179,179,0
+without_gpp,US-UMB,senescence,210,210,0
+without_gpp,US-UMB,end,305,305,0
+without_gpp,US-UMd,start,140,137,-3
+without_gpp,US-UMd,maturity,177,174,-3
+without_gpp,US-UMd,senescence,186,195,9
+without_gpp,US-UMd,end,305,307,2
+without_gpp,US-WCr,start,148,142,-6
+without_gpp,US-WCr,maturity,181,182,1
+without_gpp,US-WCr,senescence,220,205,-15
+without_gpp,US-WCr,end,285,289,4
+without_nee,CA-Oas,start,133,133,0
+without_nee,CA-Oas,maturity,175,175,0
+without_nee,CA-Oas,senescence,239,240,1
+without_nee,CA-Oas,end,292,292,0
+without_nee,DK-Sor,start,103,103,0
+without_nee,DK-Sor,maturity,157,157,0
+without_nee,DK-Sor,senescence,254,255,1
+without_nee,DK-Sor,end,323,323,0
+without_nee,FR-Fon,start,100,100,0
+without_nee,FR-Fon,maturity,150,150,0
+without_nee,FR-Fon,senescence,260,261,1
+without_nee,FR-Fon,end,332,332,0
+without_nee,IT-Col,start,119,118,-1
+without_nee,IT-Col,maturity,168,168,0
+without_nee,IT-Col,senescence,252,252,0
+without_nee,IT-Col,end,320,319,-1
+without_nee,JP-Api,start,126,127,1
+without_nee,JP-Api,maturity,159,159,0
+without_nee,JP-Api,senescence,257,258,1
+without_nee,JP-Api,end,315,314,-1
+without_nee,JP-Spp,start,123,123,0
+without_nee,JP-Spp,maturity,163,163,0
+without_nee,JP-Spp,senescence,265,266,1
+without_nee,JP-Spp,end,322,322,0
+without_nee,JP-Tak,start,132,132,0
+without_nee,JP-Tak,maturity,161,161,0
+without_nee,JP-Tak,senescence,254,255,1
+without_nee,JP-Tak,end,318,318,0
+without_nee,US-Bar,start,122,121,-1
+without_nee,US-Bar,maturity,167,167,0
+without_nee,US-Bar,senescence,253,254,1
+without_nee,US-Bar,end,310,309,-1
+without_nee,US-Ha1,start,130,130,0
+without_nee,US-Ha1,maturity,175,176,1
+without_nee,US-Ha1,senescence,253,254,1
+without_nee,US-Ha1,end,315,314,-1
+without_nee,US-MMS,start,110,110,0
+without_nee,US-MMS,maturity,155,155,0
+without_nee,US-MMS,senescence,255,256,1
+without_nee,US-MMS,end,323,323,0
+without_nee,US-Moz,start,104,103,-1
+without_nee,US-Moz,maturity,154,154,0
+without_nee,US-Moz,senescence,276,277,1
+without_nee,US-Moz,end,324,323,-1
+without_nee,US-Pfa,start,116,115,-1
+without_nee,US-Pfa,maturity,176,176,0
+without_nee,US-Pfa,senescence,242,242,0
+without_nee,US-Pfa,end,316,317,1
+without_nee,US-UMB,start,132,132,0
+without_nee,US-UMB,maturity,173,173,0
+without_nee,US-UMB,senescence,257,257,0
+without_nee,US-UMB,end,314,313,-1
+without_nee,US-UMd,start,127,127,0
+without_nee,US-UMd,maturity,171,171,0
+without_nee,US-UMd,senescence,262,263,1
+without_nee,US-UMd,end,315,314,-1
+without_nee,US-WCr,start,132,133,1
+without_nee,US-WCr,maturity,175,176,1
+without_nee,US-WCr,senescence,244,244,0
+without_nee,US-WCr,end,299,298,-1
+without_reco,CA-Oas,start,133,133,0
+without_reco,CA-Oas,maturity,176,176,0
+without_reco,CA-Oas,senescence,235,235,0
+without_reco,CA-Oas,end,291,291,0
+without_reco,DK-Sor,start,113,113,0
+without_reco,DK-Sor,maturity,159,159,0
+without_reco,DK-Sor,senescence,259,259,0
+without_reco,DK-Sor,end,323,322,-1
+without_reco,FR-Fon,start,106,106,0
+without_reco,FR-Fon,maturity,150,150,0
+without_reco,FR-Fon,senescence,253,254,1
+without_reco,FR-Fon,end,333,333,0
+without_reco,IT-Col,start,123,124,1
+without_reco,IT-Col,maturity,173,172,-1
+without_reco,IT-Col,senescence,239,238,-1
+without_reco,IT-Col,end,319,319,0
+without_reco,JP-Api,start,128,128,0
+without_reco,JP-Api,maturity,160,160,0
+without_reco,JP-Api,senescence,255,257,2
+without_reco,JP-Api,end,313,313,0
+without_reco,JP-Spp,start,125,125,0
+without_reco,JP-Spp,maturity,165,165,0
+without_reco,JP-Spp,senescence,264,264,0
+without_reco,JP-Spp,end,321,320,-1
+without_reco,JP-Tak,start,133,133,0
+without_reco,JP-Tak,maturity,161,161,0
+without_reco,JP-Tak,senescence,250,252,2
+without_reco,JP-Tak,end,318,317,-1
+without_reco,US-Bar,start,125,125,0
+without_reco,US-Bar,maturity,167,167,0
+without_reco,US-Bar,senescence,251,251,0
+without_reco,US-Bar,end,309,308,-1
+without_reco,US-Ha1,start,135,133,-2
+without_reco,US-Ha1,maturity,177,177,0
+without_reco,US-Ha1,senescence,241,242,1
+without_reco,US-Ha1,end,315,314,-1
+without_reco,US-MMS,start,117,117,0
+without_reco,US-MMS,maturity,159,159,0
+without_reco,US-MMS,senescence,246,248,2
+without_reco,US-MMS,end,321,321,0
+without_reco,US-Moz,start,109,110,1
+without_reco,US-Moz,maturity,155,155,0
+without_reco,US-Moz,senescence,280,280,0
+without_reco,US-Moz,end,322,321,-1
+without_reco,US-Pfa,start,123,123,0
+without_reco,US-Pfa,maturity,176,176,0
+without_reco,US-Pfa,senescence,239,240,1
+without_reco,US-Pfa,end,312,312,0
+without_reco,US-UMB,start,136,135,-1
+without_reco,US-UMB,maturity,175,174,-1
+without_reco,US-UMB,senescence,252,253,1
+without_reco,US-UMB,end,312,311,-1
+without_reco,US-UMd,start,131,131,0
+without_reco,US-UMd,maturity,173,173,0
+without_reco,US-UMd,senescence,261,262,1
+without_reco,US-UMd,end,313,312,-1
+without_reco,US-WCr,start,135,136,1
+without_reco,US-WCr,maturity,178,177,-1
+without_reco,US-WCr,senescence,234,233,-1
+without_reco,US-WCr,end,298,298,0

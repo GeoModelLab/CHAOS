@@ -123,7 +123,7 @@ for(s in sites){
     e_nee[r]<-band_rms(seg,BANDS$nee[1],BANDS$nee[2]); e_evi[r]<-band_rms(seg,BANDS$evi[1],BANDS$evi[2])
     rms[r]<-sqrt(mean(sv^2)); zcr[r]<-sum(abs(diff(sign(sv))))/(2*length(sv))
     c_gpp[r]<-band_centroid(seg,BANDS$gpp[1],BANDS$gpp[2]); c_reco[r]<-band_centroid(seg,BANDS$reco[1],BANDS$reco[2]); c_evi[r]<-band_centroid(seg,BANDS$evi[1],BANDS$evi[2])
-    aci[r]<-tryCatch(acoustic_complexity(seg,max_freq=3000,j=.2)$AciTotAll_left,error=function(e) NA_real_)
+    aci[r]<-tryCatch(acoustic_complexity(seg,max_freq=1200,j=.2)$AciTotAll_left,error=function(e) NA_real_)
     bi[r]<-tryCatch(bioacoustic_index(seg,min_freq=0,max_freq=3000)$left_area,error=function(e) NA_real_)
     ndsi[r]<-ndsi_chaos(seg)
     win<-SR%/%10L; idx<-seq(1,length(sv)-win+1,by=win); temp_het[r]<-var(sapply(idx,function(j) sqrt(mean(sv[j:(j+win-1)]^2))),na.rm=TRUE)

@@ -1,0 +1,72 @@
+==============================================================================
+STEP 0 — REPRODUCE ACOUSTIC TYPOLOGY & VALIDATE
+==============================================================================
+
+Acoustic 4 groups (reproduced):
+  group 1 (n=4): DK-Sor, FR-Fon, US-MMS, US-Moz
+  group 2 (n=5): US-Bar, US-Ha1, US-Pfa, US-UMB, US-UMd
+  group 3 (n=4): IT-Col, JP-Api, JP-Tak, US-WCr
+  group 4 (n=2): CA-Oas, JP-Spp
+
+  >> matches paper's 4 groups exactly: 4/4
+  >> RMS cluster = {DK-Sor,FR-Fon,US-MMS,US-Moz} (early risers): True
+
+Pairwise ARI among the six acoustic indices:
+   rms-aci  ARI=+0.719
+   rms-Ht   ARI=-0.003
+   rms-SFM  ARI=+0.731
+   rms-Hf   ARI=-0.037
+   rms-zcr  ARI=-0.037
+   aci-Ht   ARI=-0.141
+   aci-SFM  ARI=+0.497
+   aci-Hf   ARI=-0.083
+   aci-zcr  ARI=-0.083
+    Ht-SFM  ARI=+0.149
+    Ht-Hf   ARI=+0.149
+    Ht-zcr  ARI=-0.044
+   SFM-Hf   ARI=-0.069
+   SFM-zcr  ARI=-0.069
+    Hf-zcr  ARI=+0.504
+  median |pairwise ARI| = 0.083  (paper: 0.08)
+  RMS-SFM=0.731 (paper 0.73) | RMS-ACI=0.719 (paper 0.72)
+
+Classical phenology partition vs acoustic 4 groups (locating the paper's 0.315):
+  EVI dates            | kmeans_raw  k=3 : ARI = 0.237
+  EVI dates            | kmeans_pca  k=3 : ARI = 0.237
+  EVI dates            | ward_pca    k=3 : ARI = 0.303
+  EVI+GPP+RECO dates   | kmeans_raw  k=3 : ARI = 0.315
+  EVI+GPP+RECO dates   | kmeans_pca  k=3 : ARI = 0.315
+  EVI+GPP+RECO dates   | ward_pca    k=3 : ARI = 0.359
+  -> closest to paper's 0.315: ARI=0.315  (all variants indicate WEAK concordance)
+
+==============================================================================
+STEP 1 — DIRECT-MULTIVARIATE BENCHMARK ON RAW VARIABLES (R1 MC1 / R2 L235)
+==============================================================================
+
+B1  identical pipeline on the 4 RAW daily trajectories (no sonification):
+    group 1: DK-Sor, FR-Fon, US-MMS, US-Moz
+    group 2: JP-Spp, US-Bar, US-Ha1
+    group 3: CA-Oas, JP-Api, JP-Tak, US-Pfa, US-UMB, US-UMd, US-WCr
+    group 4: IT-Col
+    ARI(B1, CHAOS acoustic) = 0.323
+    median |pairwise ARI| among raw-variable partitions = 0.526
+
+B2  full classical multivariate (phenodates+phenophase means, 28 feats) PCA->cluster k=4:
+    ARI(B2 kmeans, CHAOS) = 0.344 | ARI(B2 Ward, CHAOS) = 0.344
+
+B3  pooled PCA on concatenated raw trajectories (4x365) -> cluster k=4:
+    ARI(B3 kmeans, CHAOS) = 0.406 | ARI(B3 Ward, CHAOS) = 0.406
+
+==============================================================================
+SEED-STABILITY CHECK (20 seeds)
+==============================================================================
+  acoustic 4-group typology ARI vs seed42 over 20 seeds: mean=1.000 min=1.000  (1.0 = identical)
+  ARI(B1 raw-pipeline, acoustic) over seeds: mean=0.323 sd=0.000
+
+==============================================================================
+SUMMARY
+==============================================================================
+If raw-variable baselines (B1–B3) recover the CHAOS 4-group typology with
+HIGH ARI -> CHAOS is mainly a re-representation (still useful, must say so).
+If LOW/MODERATE ARI -> CHAOS reorganises the information into structure not
+trivially obtained from direct per-variable analysis (supports R1/R2 reply).

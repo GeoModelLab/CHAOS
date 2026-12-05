@@ -1,0 +1,16 @@
+leave one ring out: share of variants with an identical result / median ARI
+   rms      100%   1.00   min 1.00
+   aci       67%   1.00   min -0.14
+   Ht       100%   1.00   min 1.00
+   SFM      100%   1.00   min 1.00
+   Hf        98%   1.00   min 0.73
+   zcr       95%   1.00   min -0.07
+   groups    70%   1.00   min 0.26
+leave one site out: share of variants with an identical result / median ARI
+   rms      100%   1.00   min 1.00
+   aci       67%   1.00   min -0.12
+   Ht        87%   1.00   min 0.27
+   SFM      100%   1.00   min 1.00
+   Hf        93%   1.00   min -0.05
+   zcr       80%   1.00   min -0.08
+   groups    53%   1.00   min 0.36

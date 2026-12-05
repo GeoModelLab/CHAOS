@@ -1,0 +1,1802 @@
+[
+{
+"name": "reference",
+"family": "reference",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "distortion_x0.0",
+"family": "distortion",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.0001,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.0001,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.0001,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.0001,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "distortion_x0.25",
+"family": "distortion",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.225,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.225,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.225,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.225,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "distortion_x0.5",
+"family": "distortion",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.45,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.45,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.45,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.45,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "distortion_x0.75",
+"family": "distortion",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.675,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.675,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.675,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.675,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "gain_gpp_x0.5",
+"family": "gain",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 0.5,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "gain_gpp_x2.0",
+"family": "gain",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 2.0,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "gain_reco_x0.5",
+"family": "gain",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 0.5,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "gain_reco_x2.0",
+"family": "gain",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 2.0,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "gain_nee_x0.5",
+"family": "gain",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 0.5,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "gain_nee_x2.0",
+"family": "gain",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 2.0,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "gain_evi_x0.5",
+"family": "gain",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 0.5,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "gain_evi_x2.0",
+"family": "gain",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 2.0,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "gain_earlier_render",
+"family": "gain",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1.5,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 3.0,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1.25,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1.16,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "pitch_octave_up",
+"family": "pitch",
+"vars": {
+"gpp": {
+"lo": 110,
+"hi": 220,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 440,
+"hi": 660,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 55.0,
+"hi": 110,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 880,
+"hi": 1760,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 2400,
+"bands": {
+"gpp": [
+110,
+220
+],
+"reco": [
+440,
+660
+],
+"nee": [
+55.0,
+110
+],
+"evi": [
+880,
+1760
+]
+}
+},
+{
+"name": "pitch_direction_flipped",
+"family": "pitch",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": true,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": true,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "pitch_half_range",
+"family": "pitch",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 82.5,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 275.0,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 41.25,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 660.0,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+82.5
+],
+"reco": [
+220,
+275.0
+],
+"nee": [
+27.5,
+41.25
+],
+"evi": [
+440,
+660.0
+]
+}
+},
+{
+"name": "pitch_fixed",
+"family": "pitch",
+"vars": {
+"gpp": {
+"lo": 82.5,
+"hi": 82.5,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 275.0,
+"hi": 275.0,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 41.25,
+"hi": 41.25,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 660.0,
+"hi": 660.0,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "waveform_add2",
+"family": "waveform",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "add2",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "add2",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "add2",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "waveform_pad",
+"family": "waveform",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "pad",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "pad",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "pad",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "without_gpp",
+"family": "ablation",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": false
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "without_reco",
+"family": "ablation",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": false
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "without_nee",
+"family": "ablation",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": false
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": true
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+},
+{
+"name": "without_evi",
+"family": "ablation",
+"vars": {
+"gpp": {
+"lo": 55,
+"hi": 110,
+"inv": true,
+"voice": "sine",
+"lp": 0
+},
+"reco": {
+"lo": 220,
+"hi": 330,
+"inv": false,
+"voice": "sine",
+"lp": 0
+},
+"nee": {
+"lo": 27.5,
+"hi": 55,
+"inv": false,
+"voice": "table",
+"lp": 0
+},
+"evi": {
+"lo": 440,
+"hi": 880,
+"inv": false,
+"voice": "sine",
+"lp": 0
+}
+},
+"user": {
+"gpp": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"reco": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"nee": {
+"level": 1,
+"dist": 0.9,
+"on": true
+},
+"evi": {
+"level": 1,
+"dist": 0.9,
+"on": false
+}
+},
+"aci": 1200,
+"bands": {
+"gpp": [
+55,
+110
+],
+"reco": [
+220,
+330
+],
+"nee": [
+27.5,
+55
+],
+"evi": [
+440,
+880
+]
+}
+}
+]

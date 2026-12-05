@@ -17,3 +17,12 @@ old/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Revision: working material that is not part of the public repository
+~$*
+Claude outputs/
+webapp/
+wav_paper/
+manuscript/revision/
+script/revision/sensitivity/wav/
+script/revision/sensitivity/out/
