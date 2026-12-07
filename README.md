@@ -7,6 +7,8 @@ Data, code and web application for the article
 CHAOS turns the mean year of gross primary production (GPP), ecosystem respiration (RECO), net ecosystem exchange (NEE)
 and canopy greenness (EVI) of a forest into one minute of sound, and analyses that sound with ecoacoustic indices.
 
+**Archive:** [https://doi.org/10.5281/zenodo.24886965](https://doi.org/10.5281/zenodo.24886965) (repository and demonstration video, Video S1).
+
 **Web application:** <https://geomodellab.github.io/CHAOS/> (source: `docs/index.html`, a single file that also runs offline).
 With the controls in their initial position it reproduces the encoding of the article; the analysis panel recomputes
 indices, sonified phenology, ordination and clustering for the 15 sites or for records loaded by the user
